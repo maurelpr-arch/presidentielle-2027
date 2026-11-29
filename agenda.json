@@ -1,14 +1,7 @@
 {
- "maj": "2026-11-28T09:00+01:00",
+ "maj": "2026-11-29T09:00+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-11-28": [
-   {"c": "candidat", "t": "Selma Labib lance sa campagne", "q": "Conférence de presse et meeting · Paris, Espace Charenton", "x": "La candidate du NPA-Révolutionnaires lance officiellement sa campagne avec une conférence de presse suivie d’un meeting, rue de Charenton, à Paris.", "l": "https://npa-revolutionnaires.org/articles/samedi-28-novembre-conference-de-presse-et-meeting-du-npa-r-de-lancement-de-campagne-selma-labib-une-candidate-ouvriere-et-revolutionnaire-pour-en-finir-avec-le-capitalisme", "s": "npa-revolutionnaires.org", "v": "Paris", "ll": [48.84, 2.38]},
-   {"c": "candidat", "t": "François Asselineau à Carros", "q": "Réunion publique · Carros (Alpes-Maritimes), salle Écovie", "x": "Réunion publique du président de l’UPR, candidat à la présidentielle.", "l": "https://www.upr.fr/agenda/reunion-publique-de-francois-asselineau-a-carros-alpes-maritimes", "s": "upr.fr", "v": "Carros", "ll": [43.79, 7.19]},
-   {"c": "candidat", "t": "Journées nationales des femmes élues", "q": "Événement avec Delphine Batho · Paris, NewCap Event Center", "x": "La présidente de Génération Écologie, candidate, participe aux Journées nationales des femmes élues, à Paris.", "l": "https://www.delphinebatho.fr/agenda/", "s": "delphinebatho.fr", "v": "Paris", "ll": [48.83, 2.28]},
-   {"c": "parlement", "t": "Sénat : vote sur la 1re partie du budget", "q": "Séance publique, samedi", "x": "Fin de l’examen de la première partie du projet de loi de finances pour 2027, puis explications de vote et scrutin public sur cette partie.", "l": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html", "s": "senat.fr"},
-   {"c": "international", "t": "Espagne : jour de réflexion", "q": "Veille du scrutin", "x": "Plus de campagne ni de meeting la veille du vote : les Espagnols sont appelés aux urnes demain pour des élections générales anticipées.", "l": "https://www.touteleurope.eu/?p=328890", "s": "touteleurope.eu"}
-  ],
   "2026-11-29": [
    {"c": "parlement", "t": "Sénat : séance éventuelle", "q": "Dimanche, si nécessaire", "x": "Le Sénat peut siéger dimanche pour terminer la première partie du budget 2027. Aucun rendez-vous de campagne n’est recensé ce jour-là.", "l": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html", "s": "senat.fr"},
    {"c": "international", "t": "Espagne : élections générales", "q": "Scrutin national, dimanche", "x": "Les Espagnols votent pour renouveler le Congrès des députés, après la dissolution décidée par Pedro Sánchez le 5 octobre. La crise du logement et le coût de la vie dominent la campagne.", "l": "https://www.touteleurope.eu/?p=328890", "s": "touteleurope.eu"}
@@ -83,6 +76,9 @@
   "2026-12-11": [
    {"c": "parlement", "t": "Sénat et Assemblée : suite des travaux", "q": "Séances publiques, vendredi (ordres du jour à vérifier)", "x": "Les deux assemblées poursuivent leurs travaux de la semaine. Aucun rendez-vous de campagne n’est recensé ce jour-là.", "l": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html", "s": "senat.fr"},
    {"c": "international", "t": "Ukraine : suite des discussions diplomatiques", "q": "Dossier en cours", "x": "Après le sommet Trump-Poutine-Xi de Shenzhen et la réunion des alliés de Kyiv à Berlin le 19 novembre, les discussions sur l’Ukraine se poursuivent.", "l": "https://www.parismatch.be/actualites/monde/2026/11/19/le-sommet-inedit-xi-trump-poutine-se-termine-apres-moins-de-deux-heures-P5RRUUXNWZAMBLZCIUGGCK5UXM/", "s": "parismatch.be"}
+  ],
+  "2026-12-12": [
+   {"c": "international", "t": "Ukraine : négociations en cours", "q": "Dossier en cours", "x": "Les discussions diplomatiques sur l’Ukraine se poursuivent après le sommet de Shenzhen et la réunion des alliés de Kyiv à Berlin.", "l": "https://www.parismatch.be/actualites/monde/2026/11/19/le-sommet-inedit-xi-trump-poutine-se-termine-apres-moins-de-deux-heures-P5RRUUXNWZAMBLZCIUGGCK5UXM/", "s": "parismatch.be"}
   ]
  }
 }
