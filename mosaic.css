@@ -73,7 +73,13 @@ html body header.top>#majbox .cd b{font-weight:700}
 html body header.top .sem-bloc{max-width:none;margin:34px 0 8px}
 html body header.top .sem-bloc .section-h{margin-top:0}
 html body header.top .sem-bloc .sub{margin:0 0 16px}
-html body .sem-flip{height:auto;min-height:244px;display:flex}
+html body .sem-flip{height:auto;min-height:200px;display:flex}
+html body header.top .sem-bloc .flips.flips-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (max-width:560px){html body header.top .sem-bloc .flips.flips-4{grid-template-columns:minmax(0,1fr)}}
+html body .sem-flip .fig{white-space:nowrap;font-size:clamp(34px,4vw,46px)}
+html body .sem-flip .ft{font-size:clamp(19px,1.9vw,23px)}
+html body .sem-flip .fteaser{font-size:15.5px;line-height:1.45;color:#2b2b2b}
+html body .sem-flip.is-dark .fteaser{color:rgba(255,255,255,.86)}
 html body .sem-flip .face{position:static;flex:1;display:flex;flex-direction:column;gap:2px;padding:14px 16px 12px}
 html body .sem-flip .fhint{font-weight:500;font-size:12.5px}
 html body .sem-flip .fhint a{color:#0B3D91;font-weight:600;text-decoration:underline}
