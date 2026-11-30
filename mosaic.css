@@ -12,7 +12,7 @@ html body .mo-art h3{margin:10px 0 10px;font:600 clamp(24px,2.1vw,30px)/1.12 var
 .mo-more:hover{text-decoration:underline}
 .mo-more:focus-visible{outline:3px solid #F2B90F;outline-offset:3px}
 .mo-sub+.mo-more{margin-top:auto}
-.mo-art .mo-sub{flex:0 1 auto;margin-bottom:14px}
+.mo-art .mo-sub{flex:0 1 auto;margin-bottom:14px;font-size:16.5px;line-height:1.5;color:#000}
 .mo-img{padding:0;background:#111;border-color:#111;border-top-color:#000}
 .mo-pic{position:relative;flex:1;min-height:0;background:#111}
 .mo-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}

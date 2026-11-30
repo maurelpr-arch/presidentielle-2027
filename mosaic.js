@@ -9,6 +9,12 @@
     "visuel-facebook-paysage":["visuel-facebook-paysage","Publication Facebook","paysage",1200,630,"Paysage 1,9:1 · Facebook, LinkedIn"]
   };
   var X=["visuel-x-paysage","Le site sur X","paysage",1600,900,"Paysage 16:9 · X"];
+  /* 30 nov. : la mosaïque passe de 9 à 6 cartes. Les cartes image Facebook et X prennent la 2e et la 3e place (à la place du semainier et de la chronologie, qui restent dans la fenêtre « Des visuels prêts à publier ») ; la story verticale n'a plus de carte. */
+  var CARTE={"visuel-carre-1-la-question":MAP["visuel-facebook-paysage"],"visuel-carre-2-500-parrainages":X};
+  Array.prototype.forEach.call(document.querySelectorAll("#partager li.mo-img"),function(li){
+    var im=li.querySelector("img"), a=li.querySelector(".mo-dl"), kk=key(im?im.getAttribute("src"):(a?a.getAttribute("href"):""));
+    if(kk==="visuel-story-vertical"||kk==="visuel-facebook-paysage") li.parentNode.removeChild(li);
+  });
   function key(src){ var m=/partage\/([^\/?#]+)\.jpg/.exec(src||""); return m?m[1]:""; }
   function frame(v){
     var f=document.createElement("iframe"); f.className="pv"; f.src="partage/"+v[0]+".html"; f.title="Visuel « "+v[1]+" »";
@@ -29,18 +35,13 @@
   /* Cartes de la mosaïque */
   var cards=document.querySelectorAll("#partager li.mo-img"), last=null;
   Array.prototype.forEach.call(cards,function(li){
-    var im=li.querySelector("img"), a=li.querySelector(".mo-dl"), v=MAP[key(im?im.getAttribute("src"):(a?a.getAttribute("href"):""))];
+    var im=li.querySelector("img"), a=li.querySelector(".mo-dl"), kk=key(im?im.getAttribute("src"):(a?a.getAttribute("href"):"")), v=CARTE[kk]||MAP[kk];
     if(!v) return;
     put(li.querySelector(".mo-pic"),v);
     if(a){ a.removeAttribute("download"); a.href="partage/"+v[0]+".html"; a.target="_blank"; a.rel="noopener"; a.textContent=v[1]+" · Voir ↗"; }
     var k=li.querySelector(".mo-kick"); if(k) k.textContent="Visuel · "+v[2];
     last=li;
   });
-  if(last){
-    var c=last.cloneNode(true), pic=c.querySelector(".mo-pic"), a=c.querySelector(".mo-dl");
-    last.parentNode.insertBefore(c,last.nextSibling); put(pic,X);
-    a.href="partage/"+X[0]+".html"; a.textContent=X[1]+" · Voir ↗"; c.querySelector(".mo-kick").textContent="Visuel · "+X[2];
-  }
   /* Liste détaillée (fenêtre « Des visuels prêts à publier ») */
   var items=document.querySelectorAll("#mo-visuels .visuels > li"), lastLi=null;
   Array.prototype.forEach.call(items,function(li){
@@ -56,8 +57,13 @@
     lastLi.parentNode.insertBefore(c2,lastLi.nextSibling); w2.style.aspectRatio=X[3]+"/"+X[4]; put(w2,X);
     c2.querySelector(".cap").firstChild.nodeValue=X[1]; c2.querySelector(".cap small").textContent=X[5]; b2.href="partage/"+X[0]+".html";
   }
-  var sub=document.querySelector('.mo-more[data-open="mo-visuels"]'); sub=sub&&sub.parentNode.querySelector(".mo-sub");
-  if(sub) sub.textContent="Six visuels à publier : semainier, chronologie, cartes à retourner, story, Facebook et X.";
+  /* Cartes texte remplies d'entrée de jeu (30 nov.) : le texte visible remplit la carte, « Lire la suite » ouvre le reste. */
+  var TEXTES={
+    "mo-concepteur":"Pierre Maurel, électeur français comme les autres, sans parti ni appartenance politique, habitant du 20e arrondissement de Paris. Consultant indépendant en communication et relations presse depuis 2011, il a conçu ce site pour aider chacun à s’y retrouver dans la présidentielle de 2027, sans parti pris.",
+    "mo-partage":"Ce site est fait pour circuler : envoyez-le à vos proches, à votre famille, à vos collègues. Un clic suffit pour l’envoyer par WhatsApp, Facebook ou e-mail, copier le lien ou l’ouvrir dans une autre application. Pour Instagram, téléchargez un visuel et collez l’adresse du site dans votre bio ou votre story.",
+    "mo-visuels":"Six visuels prêts à publier, à télécharger avec le lien du site : le semainier, la chronologie, les cartes à retourner, une story verticale, une publication Facebook et une image pour X. Instagram ne permet pas de partager un lien depuis un site : publiez le visuel dans l’application, puis collez l’adresse dans votre bio."
+  };
+  Object.keys(TEXTES).forEach(function(id){ var b=document.querySelector('.mo-more[data-open="'+id+'"]'), s=b&&b.parentNode.querySelector(".mo-sub"); if(s) s.textContent=TEXTES[id]; });
 })();
 
 /* Édito de la semaine en carte à retourner : si edito.json contient "suite" (liste de paragraphes), la carte reçoit un bouton « Lire la suite » qui ouvre le texte complet dans une fenêtre,
