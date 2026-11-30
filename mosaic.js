@@ -150,3 +150,45 @@
   dlg.addEventListener("click",function(e){ if(e.target===dlg) dlg.close(); });
   Array.prototype.forEach.call(btns,function(b){ b.addEventListener("click",function(){ ouvrir(b); }); });
 })();
+
+/* Compte à rebours (30 nov.) : ligne fixe, jaune, dans la barre noire du haut ; calculée à l'ouverture de la page (jours restants, heure de Paris). */
+(function(){
+  var box=document.getElementById("majbox"); if(!box||box.querySelector(".cd")) return;
+  function jours(a){ // nombre de jours entre aujourd'hui (Paris) et la date a "AAAA-MM-JJ"
+    var j=new Intl.DateTimeFormat("fr-CA",{timeZone:"Europe/Paris"}).format(new Date()).split("-");
+    return Math.round((Date.UTC(+a.slice(0,4),+a.slice(5,7)-1,+a.slice(8,10))-Date.UTC(+j[0],+j[1]-1,+j[2]))/864e5);
+  }
+  function mot(n){ return n===0?"aujourd’hui":(n===1?"demain":"dans "+n+" jours"); }
+  var t1=jours("2027-04-18"), t2=jours("2027-03-12"), parts=[];
+  if(t2>=0) parts.push("<b>Fin des parrainages</b> "+mot(t2)+" (12 mars, 18 h)");
+  if(t1>=0) parts.push("<b>Premier tour</b> "+mot(t1)+" (18 avril)");
+  if(!parts.length) return;
+  var p=document.createElement("p"); p.className="cd"; p.innerHTML=parts.reverse().join(" · ");
+  box.appendChild(p);
+})();
+
+/* Carte « Ce qui a changé cette semaine » (30 nov.) : sous le semainier, avant la 1re rangée de cartes à retourner. Données : semaine.json. */
+(function(){
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function liste(a){ return "<ul>"+a.map(function(e){ return '<li><span class="sem-d">'+esc(e.d)+'</span><span class="sem-t">'+esc(e.t)+(e.u?' <a href="'+esc(e.u)+'" target="_blank" rel="noopener">'+esc(e.s||"source")+'</a>':"")+"</span></li>"; }).join("")+"</ul>"; }
+  fetch("semaine.json",{cache:"no-store"}).then(function(r){ return r.ok?r.json():null; }).then(function(d){
+    if(!d||!(d.nouveau||[]).length&&!(d.asuivre||[]).length) return;
+    var sec=document.createElement("section"); sec.className="sem-bloc"; sec.setAttribute("aria-labelledby","h-sem");
+    var h='<h2 class="section-h" id="h-sem">'+esc(d.titre||"Ce qui a changé cette semaine")+'</h2>';
+    if(d.sous) h+='<p class="sub">'+esc(d.sous)+'</p>';
+    h+='<div class="sem-card">';
+    if((d.nouveau||[]).length) h+='<div class="sem-col"><h3>Nouveau</h3>'+liste(d.nouveau)+'</div>';
+    if((d.asuivre||[]).length) h+='<div class="sem-col"><h3>À suivre</h3>'+liste(d.asuivre)+'</div>';
+    sec.innerHTML=h+'</div>';
+    var placed=false;
+    function placer(){
+      var b1=document.getElementById("h-fr1"); if(!b1||placed) return placed;
+      var s=b1.closest("section")||b1; s.parentNode.insertBefore(sec,s); placed=true; return true;
+    }
+    if(!placer()){
+      var mo=new MutationObserver(function(){ if(placer()) mo.disconnect(); });
+      mo.observe(document.body,{childList:true,subtree:true});
+      setTimeout(function(){ mo.disconnect(); if(!placed){ var ms=document.querySelector("section.mosaic"); if(ms) ms.parentNode.insertBefore(sec,ms); } },10000);
+    }
+  }).catch(function(){});
+})();

@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-30",
+  "titre": "Ce qui a changé cette semaine",
+  "sous": "Les nouveautés de la campagne, puis les rendez-vous à suivre. Actualisé chaque matin, avec les sources.",
+  "nouveau": [
+    {"d": "17 nov.", "t": "Primaire à droite et au centre : les équipes de Gabriel Attal, Bruno Retailleau et David Lisnard se sont réunies pour organiser une primaire ouverte. Édouard Philippe la refuse. Un vote en janvier est envisagé, les dates ne sont pas arrêtées.", "s": "Public Sénat", "u": "https://www.publicsenat.fr/actualites/politique/primaire-les-equipes-dattal-retailleau-et-lisnard-salignent-sur-un-vote-en-janvier-moins-sur-le-cas-deric-zemmour"}
+  ],
+  "asuivre": [
+    {"d": "1er déc.", "t": "Meeting de La France insoumise à Besançon.", "s": "macommune.info", "u": "https://www.macommune.info/presidentielle-2027-grand-meeting-de-la-france-insoumise-le-1er-decembre-a-besancon/"},
+    {"d": "5 déc.", "t": "Jean-Luc Mélenchon au Havre.", "s": "melenchon2027.fr", "u": "https://melenchon2027.fr/agenda-de-campagne/"},
+    {"d": "6 déc.", "t": "Raphaël Glucksmann lance sa campagne.", "s": "glucks2027.fr", "u": "https://glucks2027.fr/meeting/"},
+    {"d": "9 déc.", "t": "Sénat : vote sur l’ensemble du budget 2027.", "s": "senat.fr", "u": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html"},
+    {"d": "10 au 13 déc.", "t": "Les adhérents des Écologistes choisissent entre une candidature de Marine Tondelier et le soutien à un autre candidat de gauche.", "s": "Public Sénat", "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice"}
+  ]
+}
