@@ -1,11 +1,7 @@
 {
- "maj": "2026-11-29T09:00+01:00",
+ "maj": "2026-11-30T09:00+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-11-29": [
-   {"c": "parlement", "t": "Sénat : séance éventuelle", "q": "Dimanche, si nécessaire", "x": "Le Sénat peut siéger dimanche pour terminer la première partie du budget 2027. Aucun rendez-vous de campagne n’est recensé ce jour-là.", "l": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html", "s": "senat.fr"},
-   {"c": "international", "t": "Espagne : élections générales", "q": "Scrutin national, dimanche", "x": "Les Espagnols votent pour renouveler le Congrès des députés, après la dissolution décidée par Pedro Sánchez le 5 octobre. La crise du logement et le coût de la vie dominent la campagne.", "l": "https://www.touteleurope.eu/?p=328890", "s": "touteleurope.eu"}
-  ],
   "2026-11-30": [
    {"c": "candidat", "t": "Édouard Philippe à Massy", "q": "Réunion publique · Massy (Essonne), Espace Liberté", "x": "Réunion publique du candidat d’Horizons, en Essonne.", "l": "https://www.edouardphilippe.fr/", "s": "edouardphilippe.fr", "v": "Massy", "ll": [48.73, 2.27]},
    {"c": "candidat", "t": "Bruno Retailleau à Saint-Maur", "q": "Réunion publique « À vous la parole » · Saint-Maur-des-Fossés (Val-de-Marne)", "x": "Rendez-vous public du candidat Les Républicains, dans la salle des Fêtes de l’hôtel de ville.", "l": "https://agenda.republicains.fr/online-form/34f13233-a-vous-la-parole-saint-maur-des-fosses", "s": "agenda.republicains.fr", "v": "Saint-Maur-des-Fossés", "ll": [48.8, 2.49]},
@@ -79,6 +75,9 @@
   ],
   "2026-12-12": [
    {"c": "international", "t": "Ukraine : négociations en cours", "q": "Dossier en cours", "x": "Les discussions diplomatiques sur l’Ukraine se poursuivent après le sommet de Shenzhen et la réunion des alliés de Kyiv à Berlin.", "l": "https://www.parismatch.be/actualites/monde/2026/11/19/le-sommet-inedit-xi-trump-poutine-se-termine-apres-moins-de-deux-heures-P5RRUUXNWZAMBLZCIUGGCK5UXM/", "s": "parismatch.be"}
+  ],
+  "2026-12-13": [
+   {"c": "international", "t": "Ukraine : discussions diplomatiques en cours", "q": "Dossier en cours", "x": "Les discussions diplomatiques sur l’Ukraine se poursuivent après le sommet de Shenzhen et la réunion des alliés de Kyiv à Berlin.", "l": "https://www.parismatch.be/actualites/monde/2026/11/19/le-sommet-inedit-xi-trump-poutine-se-termine-apres-moins-de-deux-heures-P5RRUUXNWZAMBLZCIUGGCK5UXM/", "s": "parismatch.be"}
   ]
  }
 }
