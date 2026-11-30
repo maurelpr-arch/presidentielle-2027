@@ -53,6 +53,14 @@ html body .flip.is-dark .fteaser{color:rgba(255,255,255,.84)}
 html body .flip.is-dark .front-btn:hover .fhint{color:var(--al,#fff)}
 html body .flip.is-dark .back{border-top-color:var(--al,#fff)}
 
-/* ===== Bandeau défilant (30 nov., 16 h 03) : plus d'étiquette « Le site en bref », ni cadre, ni fond de couleur : seulement le texte qui défile, noir sur le blanc de la page ===== */
+/* ===== Bandeau défilant (30 nov., 16 h 19) : ni cadre, ni fond, ni ligne ; juste « À découvrir : » en noir (gras) suivi du texte qui défile, noir sur le blanc de la page ===== */
 html body header.top p.pitch.ticker{background:none;border:0;border-radius:0;color:#000}
-html body header.top p.pitch.ticker .tk-label{display:none}
+html body header.top p.pitch.ticker .tk-label{display:flex;align-items:center;padding:8px 8px 8px 0;background:none;color:#000;font:700 clamp(12px,1.05vw,14px)/1.2 var(--body);letter-spacing:0;text-transform:none}
+
+/* ===== Carte « L'édito de la semaine » (30 nov., 16 h 19) : fond noir, texte blanc, titre et filet du haut en jaune (guêpe) ===== */
+html body .mo-card.mo-art.ag-edito{background:#000 none;border-color:#000;border-top:5px solid #FFC20E}
+html body .ag-edito .mo-kick{color:#fff}
+html body .mo-art.ag-edito h3{color:#FFC20E}
+html body .ag-edito .ag-edito-txt{color:#fff}
+html body .ag-edito .mo-more{color:#fff;border-top-color:rgba(255,255,255,.35)}
+html body .ag-edito .ag-edito-sig{color:#fff;border-top-color:rgba(255,255,255,.35)}
