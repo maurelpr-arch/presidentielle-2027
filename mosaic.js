@@ -192,3 +192,16 @@
     }
   }).catch(function(){});
 })();
+
+/* Menu fixe (30 nov.) : quand le menu du haut sort de l'écran en défilant vers le bas, une barre fixe reprend les mêmes liens en haut de la fenêtre. Elle se range dès qu'on remonte. */
+(function(){
+  var nav=document.querySelector(".topnav"), ul=document.querySelector(".tn-links"), brand=document.querySelector(".brand"); if(!nav||!ul||!brand) return;
+  var bar=document.createElement("nav"); bar.className="stickbar"; bar.setAttribute("aria-hidden","true");
+  var c=ul.cloneNode(true); c.className="sb-links";
+  Array.prototype.forEach.call(c.querySelectorAll("a"),function(a){ a.tabIndex=-1; });
+  bar.appendChild(c); document.body.appendChild(bar);
+  function place(){ var r=brand.getBoundingClientRect(); bar.style.paddingLeft=Math.max(12,r.left)+"px"; bar.style.paddingRight=Math.max(12,document.documentElement.clientWidth-r.right)+"px"; }
+  function upd(){ bar.classList.toggle("on",nav.getBoundingClientRect().bottom<0); }
+  place(); upd();
+  window.addEventListener("scroll",upd,{passive:true}); window.addEventListener("resize",function(){ place(); upd(); });
+})();
