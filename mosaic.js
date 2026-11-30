@@ -205,3 +205,71 @@
   place(); upd();
   window.addEventListener("scroll",upd,{passive:true}); window.addEventListener("resize",function(){ place(); upd(); });
 })();
+
+/* Deux cartes à retourner de plus (30 nov.), créées ici (sans toucher à app.js) avec le même gabarit et le même comportement que les autres :
+   - « Où en sont les candidatures ? » : 4e carte de la rangée 2 (la carte « présidents » passe dans la colonne de droite) ; une seule source datée (LCP, 23 nov.) ;
+   - « Pourquoi les chiffres ne sont pas les mêmes ? » : en tête de la colonne de droite ; compare les comptages des différentes sources.
+   Les sources se contredisent sur les statuts : on n'affiche que des faits attribués, avec leur date. */
+(function(){
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  var GRP=[
+    ["Déclarés, attendus sur la ligne de départ",["Nathalie Arthaud","Jean-Luc Mélenchon","Fabien Roussel","Raphaël Glucksmann","Éric Zemmour","Marine Le Pen (en attente de la décision sur son pourvoi en cassation)","Dominique de Villepin (officialisé le 20 novembre)"]],
+    ["Déclarés, présence jugée incertaine (bloc central et droite)",["Gabriel Attal","Édouard Philippe","Bruno Retailleau","David Lisnard"]],
+    ["Ont exprimé leurs ambitions",["Marine Tondelier (vote des militants le 13 décembre)","Delphine Batho","Karim Bouamrane","Gilles Platret","Olivier Becht"]],
+    ["Candidatures annoncées",["Nicolas Dupont-Aignan","Florian Philippot","François Asselineau","Selma Labib","Mira Markovic","Jean Lassalle","Francis Lalanne","Anasse Kazib"]],
+    ["Personnalités de la société civile",["Natacha Polony","Teddy Riner"]],
+    ["N’ont pas encore officialisé leur choix",["Xavier Bertrand (décision d’ici fin 2026)","François Hollande (attend janvier)","Thierry Breton","Élisabeth Borne","Bruno Le Maire","Christine Lagarde","Matthieu Pigasse"]],
+    ["Autres personnalités annoncées",["Clara Egger","Antoine Mikolajczak","Juan Branco","Augustin Billetdoux","Joël Chevé","Christian Collovati","Sylvain Durif","Jean-François Legendre","Benoît Mathieu","Manolo Mlekuz","Erwan Rohou"]]
+  ];
+  function backStatuts(){
+    var g=GRP.map(function(x){ return '<div class="cgroup"><h4><i></i>'+esc(x[0])+' <span>'+x[1].length+'</span></h4><div class="chips">'+x[1].map(function(n){ return '<div class="chip"><b>'+esc(n)+'</b></div>'; }).join("")+'</div></div>'; }).join("");
+    return '<p>Le point selon <b>une seule source, datée</b> : LCP, article du 10 novembre 2026 mis à jour le 23 novembre. Le classement est celui de LCP, pas le nôtre.</p>'+g+
+      '<p class="note" style="margin-top:12px">LCP ne signale aucun renoncement ou retrait. Notre chronologie mentionne en revanche le retrait de François Ruffin le 21 novembre : les sources divergent, à vérifier. Ce classement diffère de celui de Poligraph (32 candidatures, carte « Les courants politiques »). Source : <a href="https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932" target="_blank" rel="noopener">LCP</a>.</p>';
+  }
+  function backChiffres(){
+    return '<p>Il n’existe pas de liste officielle avant la mi-mars 2027. Chaque média ou base de données compte à sa façon.</p>'+
+      '<ul><li><b>25</b> candidats référencés : <a href="https://votons-2027.fr/candidats" target="_blank" rel="noopener">votons-2027.fr</a>, avec leur statut (déclaré ou pressenti).</li>'+
+      '<li><b>26</b> « déjà déclarés » et une trentaine de prétendants : <a href="https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932" target="_blank" rel="noopener">LCP</a>, mis à jour le 23 novembre. Les noms cités, tous statuts confondus, sont plus nombreux (44 selon notre décompte).</li>'+
+      '<li><b>32</b> candidatures annoncées : Poligraph, au 22 novembre. C’est le chiffre retenu par ce site.</li>'+
+      '<li><b>38</b> candidatures : franceinfo, au 24 novembre.</li>'+
+      '<li><b>51</b> personnalités suivies, avec cinq statuts possibles (déclarée, en primaire, pressentie, empêchée, renoncement) : <a href="https://www.data.gouv.fr/datasets/candidatures-a-lelection-presidentielle-2027-statuts-sources" target="_blank" rel="noopener">jeu de données 2027etmoi sur data.gouv.fr</a>, mis à jour le 20 novembre.</li></ul>'+
+      '<p><b>Pourquoi l’écart ?</b></p><ul><li>Compter les seuls déclarés, ou aussi les pressentis et ceux qui attendent un vote interne ou une primaire.</li><li>Inclure ou non les petites candidatures et les personnalités de la société civile.</li><li>La date : des candidatures s’ajoutent, d’autres sont retirées.</li></ul>'+
+      '<p class="note">Ce qui compte vraiment : les <b>500 parrainages</b> d’élus à réunir avant le 12 mars 2027, 18 h. Douze candidats y étaient parvenus en 2022.</p>';
+  }
+  var CARTES=[
+    {id:"statuts",fig:"26",figl:"déjà déclarés, selon LCP",title:"Où en sont les candidatures ?",teaser:"Déclarés, ambitions exprimées, pas encore officialisés : le point selon une source datée.",accent:"#2F6FD0",back:backStatuts},
+    {id:"chiffres",fig:"25 à 51",figl:"selon qui compte",title:"Pourquoi les chiffres ne sont pas les mêmes ?",teaser:"Cinq sources, cinq décomptes : ce que chacun compte et à quelle date.",accent:"#7A5C00",back:backChiffres}
+  ];
+  function creer(f){
+    var el=document.createElement("article"); el.className="flip"; el.id="flip-"+f.id; el.style.setProperty("--a",f.accent);
+    el.innerHTML='<div class="flip-inner"><div class="face front"><button type="button" class="front-btn" aria-expanded="false" aria-controls="back-'+f.id+'"><span class="fig">'+esc(f.fig)+'</span><span class="figl">'+esc(f.figl)+'</span><span class="ft">'+esc(f.title)+'</span><span class="fteaser">'+esc(f.teaser)+'</span><span class="fhint">Retourner la carte</span></button></div><div class="face back" id="back-'+f.id+'" role="region" aria-label="'+esc(f.title)+'"><div class="bh"><h3>'+esc(f.title)+'</h3><button type="button" class="close">Retour</button></div><div class="bb">'+f.back()+'</div></div></div>';
+    var front=el.querySelector(".front"), back=el.querySelector(".back"), fb=el.querySelector(".front-btn"), cl=el.querySelector(".close");
+    back.inert=true; back.setAttribute("aria-hidden","true");
+    function set(open,quiet){
+      if(open) Array.prototype.forEach.call(document.querySelectorAll(".flip.is-flipped"),function(o){ if(o!==el){ var c=o.querySelector(".close"); if(c) c.click(); } });
+      el.classList.toggle("is-flipped",open); fb.setAttribute("aria-expanded",open?"true":"false");
+      front.inert=open; back.inert=!open; front.setAttribute("aria-hidden",open?"true":"false"); back.setAttribute("aria-hidden",open?"false":"true");
+      if(quiet) return;
+      setTimeout(function(){ if(open){ try{ el.scrollIntoView({block:"nearest",behavior:"smooth"}); }catch(e){} cl.focus({preventScroll:true}); } else { fb.focus({preventScroll:true}); } },open?320:80);
+    }
+    fb.addEventListener("click",function(){ set(true); }); cl.addEventListener("click",function(){ set(false); });
+    el.addEventListener("keydown",function(e){ if(e.key==="Escape"&&el.classList.contains("is-flipped")) set(false); });
+    return el;
+  }
+  var done=false;
+  function installer(force){
+    if(done) return true;
+    var box=document.getElementById("flips"), pres=document.getElementById("flip-presidents"), rang=document.getElementById("h-fr2");
+    if(!box||!pres||(!rang&&!force)) return false;
+    var a=creer(CARTES[0]), b=creer(CARTES[1]);
+    if(rang&&pres.parentNode!==box){ pres.parentNode.insertBefore(a,pres); box.insertBefore(pres,box.firstChild); } /* rangée 2 : statuts à la place de « présidents » */
+    else { box.insertBefore(a,box.firstChild); }
+    box.insertBefore(b,box.firstChild);
+    done=true; return true;
+  }
+  if(!installer(false)){
+    var mo=new MutationObserver(function(){ if(installer(false)) mo.disconnect(); });
+    mo.observe(document.body,{childList:true,subtree:true});
+    setTimeout(function(){ mo.disconnect(); installer(true); },10000);
+  }
+})();
