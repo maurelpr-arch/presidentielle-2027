@@ -167,23 +167,28 @@
   box.appendChild(p);
 })();
 
-/* Carte « Ce qui a changé cette semaine » (30 nov.) : sous le semainier, avant la 1re rangée de cartes à retourner. Données : semaine.json. */
+/* Rangée « Ce qui a changé cette semaine » (30 nov.) : 3 ou 4 cartes au format des cartes à retourner (sans verso), alignées sous le semainier, avant la 1re rangée de cartes à retourner.
+   1 à 2 cartes « Nouveau » + 1 à 2 cartes « À suivre » ; s'il n'y en a que 3, la 4e est une carte de promotion du site. Données : semaine.json. */
 (function(){
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
-  function liste(a){ return "<ul>"+a.map(function(e){ return '<li><span class="sem-d">'+esc(e.d)+'</span><span class="sem-t">'+esc(e.t)+(e.u?' <a href="'+esc(e.u)+'" target="_blank" rel="noopener">'+esc(e.s||"source")+'</a>':"")+"</span></li>"; }).join("")+"</ul>"; }
+  function srcs(e){ var a=e.src||(e.u?[{s:e.s,u:e.u}]:[]); if(!a.length) return ""; return "Source"+(a.length>1?"s":"")+" : "+a.map(function(x){ return '<a href="'+esc(x.u)+'" target="_blank" rel="noopener">'+esc(x.s||"lien")+"</a>"; }).join(" · "); }
+  function carte(e,lib,accent){
+    return '<article class="flip sem-flip" style="--a:'+accent+'"><div class="face front"><span class="fig">'+esc(e.d)+'</span><span class="figl">'+lib+'</span><span class="ft">'+esc(e.h||"")+'</span><span class="fteaser">'+esc(e.t)+'</span><span class="fhint">'+srcs(e)+'</span></div></article>';
+  }
   fetch("semaine.json",{cache:"no-store"}).then(function(r){ return r.ok?r.json():null; }).then(function(d){
-    if(!d||!(d.nouveau||[]).length&&!(d.asuivre||[]).length) return;
+    if(!d) return;
+    var n=(d.nouveau||[]).slice(0,2), s=(d.asuivre||[]).slice(0,2);
+    if(!n.length&&!s.length) return;
+    var h=n.map(function(e){ return carte(e,"Nouveau","#0B3D91"); }).concat(s.map(function(e){ return carte(e,"À suivre","#2F6FD0"); }));
+    if(h.length<4) h.push('<article class="flip sem-flip is-dark" style="--a:#FFC20E;--al:#FFC20E"><div class="face front"><span class="fig">Chaque jour</span><span class="figl">le site se met à jour</span><span class="ft">Un site d’électeur, pour les électeurs</span><span class="fteaser">Agenda, carte, chronologie : tout est sourcé. Faites-le connaître autour de vous.</span><span class="fhint"><a href="#partager">Partager le site</a></span></div></article>');
     var sec=document.createElement("section"); sec.className="sem-bloc"; sec.setAttribute("aria-labelledby","h-sem");
-    var h='<h2 class="section-h" id="h-sem">'+esc(d.titre||"Ce qui a changé cette semaine")+'</h2>';
-    if(d.sous) h+='<p class="sub">'+esc(d.sous)+'</p>';
-    h+='<div class="sem-card">';
-    if((d.nouveau||[]).length) h+='<div class="sem-col"><h3>Nouveau</h3>'+liste(d.nouveau)+'</div>';
-    if((d.asuivre||[]).length) h+='<div class="sem-col"><h3>À suivre</h3>'+liste(d.asuivre)+'</div>';
-    sec.innerHTML=h+'</div>';
+    var t='<h2 class="section-h" id="h-sem">'+esc(d.titre||"Ce qui a changé cette semaine")+'</h2>';
+    if(d.sous) t+='<p class="sub">'+esc(d.sous)+'</p>';
+    sec.innerHTML=t+'<div class="flips flips-4">'+h.join("")+'</div>';
     var placed=false;
     function placer(){
       var b1=document.getElementById("h-fr1"); if(!b1||placed) return placed;
-      var s=b1.closest("section")||b1; s.parentNode.insertBefore(sec,s); placed=true; return true;
+      var x=b1.closest("section")||b1; x.parentNode.insertBefore(sec,x); placed=true; return true;
     }
     if(!placer()){
       var mo=new MutationObserver(function(){ if(placer()) mo.disconnect(); });
