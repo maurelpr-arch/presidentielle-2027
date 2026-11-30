@@ -70,9 +70,9 @@ html body header.top>#majbox .cd{grid-column:2;margin:2px 0 0;color:#FFC20E;font
 html body header.top>#majbox .cd b{font-weight:700}
 
 /* ===== Rangée « Ce qui a changé cette semaine » (30 nov.) : 3 ou 4 cartes au format des cartes à retourner, sans verso ===== */
-html body .sem-bloc{max-width:none;margin:34px 0 8px}
-html body .sem-bloc .section-h{margin-top:0}
-html body .sem-bloc .sub{margin:0 0 16px}
+html body header.top .sem-bloc{max-width:none;margin:34px 0 8px}
+html body header.top .sem-bloc .section-h{margin-top:0}
+html body header.top .sem-bloc .sub{margin:0 0 16px}
 html body .sem-flip{height:auto;min-height:244px;display:flex}
 html body .sem-flip .face{position:static;flex:1;display:flex;flex-direction:column;gap:2px;padding:14px 16px 12px}
 html body .sem-flip .fhint{font-weight:500;font-size:12.5px}
