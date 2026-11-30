@@ -51,7 +51,7 @@
   }
   if(flipsBox){
     var b1=bloc("h-fr1","Cartes à retourner","Cliquez sur une carte pour la retourner : les candidats, les électeurs, les gouvernements et les parrainages.",RANG1);
-    var b2=bloc("h-fr2","Cartes à retourner, la suite","Cliquez sur une carte pour la retourner : les dates du scrutin, les législatives, la FAQ de l’électeur et les présidents.",RANG2);
+    var b2=bloc("h-fr2","Cartes à retourner, la suite","Cliquez sur une carte pour la retourner : les dates du scrutin, les législatives, la FAQ de l’électeur et l’état des candidatures.",RANG2);
     var placed=false;
     var placer=function(){
       var m=document.querySelector("header.top .ag-map"); if(!m||placed) return !!placed;
