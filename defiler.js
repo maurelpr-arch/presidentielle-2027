@@ -32,8 +32,10 @@
      la 1re juste après « L'agenda politique de la semaine » (avant la carte des rendez-vous), la 2e juste après la carte (avant la mosaïque).
      Les 12 autres restent dans la colonne qui défile. Quelques cartes ont un recto noir (texte en couleur et en blanc) : liste NOIRES, à ajuster ici.
      Le verso reste sur fond papier (contenu long : tableaux, cercles). */
-  var RANG1=["candidats","electeurs","gouvernements","parrainages"], RANG2=["dates","faq","presidents","legislatives"];
-  var NOIRES={gouvernements:"#C3A9FF",faq:"#FF8A8A","2022":"#8FB0FF",referendums:"#F2C14E"};
+  var RANG1=["candidats","electeurs","gouvernements","parrainages"], RANG2=["dates","legislatives","faq","presidents"];
+  /* Rectos noirs : même modèle que la carte de l'édito (fond noir, filet du haut, chiffre et libellé en jaune, reste en blanc), même jaune. */
+  var JAUNE="#FFC20E";
+  var NOIRES={candidats:JAUNE,legislatives:JAUNE,"2022":JAUNE,referendums:JAUNE};
   Object.keys(NOIRES).forEach(function(id){
     var c=document.getElementById("flip-"+id);
     if(c){ c.classList.add("is-dark"); c.style.setProperty("--al",NOIRES[id]); }
@@ -49,7 +51,7 @@
   }
   if(flipsBox){
     var b1=bloc("h-fr1","Cartes à retourner","Cliquez sur une carte pour la retourner : les candidats, les électeurs, les gouvernements et les parrainages.",RANG1);
-    var b2=bloc("h-fr2","Cartes à retourner, la suite","Cliquez sur une carte pour la retourner : les dates du scrutin, la FAQ de l’électeur, les présidents et les législatives.",RANG2);
+    var b2=bloc("h-fr2","Cartes à retourner, la suite","Cliquez sur une carte pour la retourner : les dates du scrutin, les législatives, la FAQ de l’électeur et les présidents.",RANG2);
     var placed=false;
     var placer=function(){
       var m=document.querySelector("header.top .ag-map"); if(!m||placed) return !!placed;
