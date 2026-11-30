@@ -28,6 +28,43 @@
     });
   }
 
+  /* 30 nov. : les 8 premières cartes quittent la colonne de droite pour deux rangées de 4, insérées dans la page :
+     la 1re juste après « L'agenda politique de la semaine » (avant la carte des rendez-vous), la 2e juste après la carte (avant la mosaïque).
+     Les 12 autres restent dans la colonne qui défile. Quelques cartes ont un recto noir (texte en couleur et en blanc) : liste NOIRES, à ajuster ici.
+     Le verso reste sur fond papier (contenu long : tableaux, cercles). */
+  var RANG1=["candidats","electeurs","gouvernements","parrainages"], RANG2=["dates","faq","presidents","legislatives"];
+  var NOIRES={gouvernements:"#C3A9FF",faq:"#FF8A8A","2022":"#8FB0FF",referendums:"#F2C14E"};
+  Object.keys(NOIRES).forEach(function(id){
+    var c=document.getElementById("flip-"+id);
+    if(c){ c.classList.add("is-dark"); c.style.setProperty("--al",NOIRES[id]); }
+  });
+  function bloc(idT,titre,sous,ids){
+    var sec=document.createElement("section"); sec.className="fr-bloc"; sec.setAttribute("aria-labelledby",idT);
+    var h=document.createElement("h2"); h.className="section-h"; h.id=idT; h.textContent=titre;
+    var p=document.createElement("p"); p.className="sub"; p.textContent=sous;
+    var g=document.createElement("div"); g.className="flips flips-4";
+    sec.appendChild(h); sec.appendChild(p); sec.appendChild(g);
+    ids.forEach(function(id){ var c=document.getElementById("flip-"+id); if(c) g.appendChild(c); });
+    return sec;
+  }
+  if(flipsBox){
+    var b1=bloc("h-fr1","Cartes à retourner","Cliquez sur une carte pour la retourner : les candidats, les électeurs, les gouvernements et les parrainages.",RANG1);
+    var b2=bloc("h-fr2","Cartes à retourner, la suite","Cliquez sur une carte pour la retourner : les dates du scrutin, la FAQ de l’électeur, les présidents et les législatives.",RANG2);
+    var placed=false;
+    var placer=function(){
+      var m=document.querySelector("header.top .ag-map"); if(!m||placed) return !!placed;
+      m.parentNode.insertBefore(b1,m); m.parentNode.insertBefore(b2,m.nextSibling); placed=true; return true;
+    };
+    if(!placer()){
+      var mo=new MutationObserver(function(){ if(placer()) mo.disconnect(); });
+      mo.observe(document.body,{childList:true,subtree:true});
+      setTimeout(function(){
+        mo.disconnect();
+        if(!placed){ var ms=document.querySelector("section.mosaic"); if(ms){ ms.parentNode.insertBefore(b1,ms); ms.parentNode.insertBefore(b2,ms); placed=true; } }
+      },10000);
+    }
+  }
+
   var cue=document.getElementById("scrollcue");
   var right=document.querySelector(".col-right");
   var more=document.getElementById("more");

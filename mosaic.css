@@ -37,3 +37,22 @@ html body .mo-art h3{margin:10px 0 10px;font:600 clamp(24px,2.1vw,30px)/1.12 var
 .mo-portrait{float:right;width:150px;max-width:34%;height:auto;margin:0 0 10px 18px;border:1px solid var(--line)}
 .mo-db .mo-full.partage,.mo-db .mo-share{margin:0;max-width:none}
 html body .mo-db .sub{font:600 16px/1.4 var(--body);color:#000}
+
+/* ===== Rangées de 4 cartes à retourner dans la page (30 nov.) : insérées par defiler.js autour de la carte des rendez-vous ===== */
+html body header.top .fr-bloc{max-width:none;margin:34px 0 8px}
+html body header.top .fr-bloc .section-h{margin-top:0}
+html body header.top .fr-bloc .sub{margin:0 0 16px}
+html body .flips.flips-4{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:1000px){html body .flips.flips-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){html body .flips.flips-4{grid-template-columns:minmax(0,1fr)}}
+/* Cartes à recto noir : texte en couleur (--al) et en blanc ; le verso garde le fond papier */
+html body .flip.is-dark .front{background-color:#000;background-image:none;border-color:#000;border-top-color:var(--al,#fff)}
+html body .flip.is-dark .fig,html body .flip.is-dark .figl{color:var(--al,#fff)}
+html body .flip.is-dark .ft,html body .flip.is-dark .fhint{color:#fff}
+html body .flip.is-dark .fteaser{color:rgba(255,255,255,.84)}
+html body .flip.is-dark .front-btn:hover .fhint{color:var(--al,#fff)}
+html body .flip.is-dark .back{border-top-color:var(--al,#fff)}
+
+/* ===== Bandeau défilant (30 nov., 16 h 03) : plus d'étiquette « Le site en bref », ni cadre, ni fond de couleur : seulement le texte qui défile, noir sur le blanc de la page ===== */
+html body header.top p.pitch.ticker{background:none;border:0;border-radius:0;color:#000}
+html body header.top p.pitch.ticker .tk-label{display:none}
