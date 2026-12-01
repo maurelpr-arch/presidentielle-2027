@@ -1,14 +1,7 @@
 {
- "maj": "2026-11-30T09:00+01:00",
+ "maj": "2026-12-01T09:00+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-11-30": [
-   {"c": "candidat", "t": "Édouard Philippe à Massy", "q": "Réunion publique · Massy (Essonne), Espace Liberté", "x": "Réunion publique du candidat d’Horizons, en Essonne.", "l": "https://www.edouardphilippe.fr/", "s": "edouardphilippe.fr", "v": "Massy", "ll": [48.73, 2.27]},
-   {"c": "candidat", "t": "Bruno Retailleau à Saint-Maur", "q": "Réunion publique « À vous la parole » · Saint-Maur-des-Fossés (Val-de-Marne)", "x": "Rendez-vous public du candidat Les Républicains, dans la salle des Fêtes de l’hôtel de ville.", "l": "https://agenda.republicains.fr/online-form/34f13233-a-vous-la-parole-saint-maur-des-fosses", "s": "agenda.republicains.fr", "v": "Saint-Maur-des-Fossés", "ll": [48.8, 2.49]},
-   {"c": "parlement", "t": "Sénat : budget, travail et écologie", "q": "Séance publique dès 9 h 30", "x": "Examen des crédits des missions « Travail, emploi et administration des ministères sociaux » puis « Écologie, développement et mobilité durables » dans le projet de loi de finances pour 2027.", "l": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html", "s": "senat.fr"},
-   {"c": "parlement", "t": "Assemblée : quatre textes dès 16 h", "q": "Séance publique", "x": "Au programme : la pension alimentaire des familles monoparentales, un fichier national des interdictions de détenir un animal, le travail en continu via la commande publique et la modernisation des communications d’urgence.", "l": "https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf", "s": "assemblee-nationale.fr"},
-   {"c": "international", "t": "Espagne : lendemain d’élections", "q": "Résultats et suite politique", "x": "Les résultats du scrutin de la veille dessinent la future majorité. Selon le score des partis, des négociations s’ouvrent pour former le gouvernement.", "l": "https://www.touteleurope.eu/?p=328890", "s": "touteleurope.eu"}
-  ],
   "2026-12-01": [
    {"c": "candidat", "t": "Bruno Retailleau à Saint-Gratien", "q": "Réunion publique « À vous la parole » · Saint-Gratien (Val-d’Oise)", "x": "Rendez-vous public du candidat Les Républicains, salle Georges Brassens.", "l": "https://agenda.republicains.fr/online-form/52f48846-a-vous-la-parole-saint-gratien", "s": "agenda.republicains.fr", "v": "Saint-Gratien", "ll": [48.97, 2.28]},
    {"c": "candidat", "t": "Meeting LFI à Besançon", "q": "Grand meeting · Besançon (Doubs), grand Kursaal, 19 h, entrée libre", "x": "Meeting de La France insoumise avec Mathilde Panot, Sophia Chikirou, Bally Bagayoko et Séverine Véziès.", "l": "https://www.macommune.info/presidentielle-2027-grand-meeting-de-la-france-insoumise-le-1er-decembre-a-besancon/", "s": "macommune.info", "v": "Besançon", "ll": [47.24, 6.02]},
@@ -78,6 +71,9 @@
   ],
   "2026-12-13": [
    {"c": "international", "t": "Ukraine : discussions diplomatiques en cours", "q": "Dossier en cours", "x": "Les discussions diplomatiques sur l’Ukraine se poursuivent après le sommet de Shenzhen et la réunion des alliés de Kyiv à Berlin.", "l": "https://www.parismatch.be/actualites/monde/2026/11/19/le-sommet-inedit-xi-trump-poutine-se-termine-apres-moins-de-deux-heures-P5RRUUXNWZAMBLZCIUGGCK5UXM/", "s": "parismatch.be"}
+  ],
+  "2026-12-14": [
+   {"c": "international", "t": "Ukraine : dossier diplomatique en cours", "q": "Dossier en cours", "x": "Les discussions diplomatiques sur l’Ukraine se poursuivent après le sommet de Shenzhen et la réunion des alliés de Kyiv à Berlin.", "l": "https://www.parismatch.be/actualites/monde/2026/11/19/le-sommet-inedit-xi-trump-poutine-se-termine-apres-moins-de-deux-heures-P5RRUUXNWZAMBLZCIUGGCK5UXM/", "s": "parismatch.be"}
   ]
  }
 }
