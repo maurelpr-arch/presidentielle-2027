@@ -119,3 +119,6 @@ html body .brand-mark circle:first-child,html body .maj-macaron circle:first-chi
 html body .brand-mark text,html body .maj-macaron text{fill:#FFC20E}
 /* Tiret électrocardiogramme sous le titre : noir (le bleu électrique disparaît) */
 html body .brand-sub span{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 14' preserveAspectRatio='none'><path d='M0 7C4 1 8 1 12 7S20 13 24 7H26.500L29 1L32 13L34.500 4L36.500 7H40' fill='none' stroke='%23000000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/></svg>")}
+/* Étiquettes du semainier (Candidat, Parlement) et pastilles de la chronologie : noires (International reste en rouge) */
+html body .c-candidat,html body .c-parlement{--c:#0A0A0A}
+html body .ev{--c:#0A0A0A!important}
