@@ -52,3 +52,5 @@ html body .rt-cloud p{margin:0 0 8px;font:400 13px/1.4 var(--body);color:rgba(25
 html body .rt-cloud .rt-svg{flex:1;display:flex;align-items:center}
 html body .rt-cloud svg{display:block;width:100%;max-width:460px;height:auto;margin:0 auto}
 html body .rt-cloud text{font-family:var(--display),Georgia,serif;font-weight:600;fill:#fff}
+/* « Ce qui a changé cette semaine » : cartes en noir sur gris, sans couleur (les autres cartes à retourner gardent leurs couleurs) */
+html body .sem-bloc .sem-flip:not(.is-dark):nth-child(n){--a:#0A0A0A!important}
