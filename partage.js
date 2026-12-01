@@ -49,3 +49,6 @@
     });
   });
 })();
+
+/* « Dans le rétro » : charge le carrousel des slogans de présidentielles (retro.js, retro.json, retro.css). */
+(function(){ var s=document.createElement("script"); s.src="retro.js"; s.defer=true; document.body.appendChild(s); })();

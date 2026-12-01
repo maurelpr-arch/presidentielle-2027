@@ -2,7 +2,7 @@
    Données : retro.json. Les affiches ne sont pas reproduites (droits) : chaque carte renvoie vers une source qui les montre. Style : retro.css. */
 (function(){
   "use strict";
-  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function esc(s){ return String(s).replace(/« /g,"« ").replace(/ »/g," »").replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
   var NB=" ";
   var lk=document.createElement("link"); lk.rel="stylesheet"; lk.href="retro.css"; document.head.appendChild(lk);
 
@@ -25,8 +25,8 @@
     var e=d.edito||{};
     var edito='<aside class="rt-edito"><span class="rt-kick">'+esc(e.kick||"")+'</span><h3>'+esc(e.titre||"")+'</h3>'+(e.paras||[]).map(function(p){ return '<p>'+esc(p)+'</p>'; }).join("")+'<p class="rt-sig">'+esc(e.signe||"")+'</p></aside>';
     var car='<div class="rt-car"><div class="rt-ctl"><span class="rt-count" id="rt-count" aria-live="polite"></span>'+
-      '<button type="button" class="rt-btn" id="rt-prev" aria-label="Élection plus ancienne"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'+
-      '<button type="button" class="rt-btn" id="rt-next" aria-label="Élection plus récente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
+      '<button type="button" class="rt-btn" id="rt-prev" aria-label="Élection plus récente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'+
+      '<button type="button" class="rt-btn" id="rt-next" aria-label="Élection plus ancienne"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
       '<div class="rt-track" id="rt-track" tabindex="0" role="region" aria-label="Slogans des présidentielles, de 2022 à 1965">'+(d.cartes||[]).map(carte).join("")+'</div></div>';
     var note='<p class="rt-note">'+esc(d.note||"")+(d.archive?' <a href="'+esc(d.archive.u)+'" target="_blank" rel="noopener">'+esc(d.archive.t)+'</a>.':'')+'</p>';
     sec.innerHTML='<h2 class="section-h" id="h-retro">'+esc(d.titre||"Dans le rétro")+'</h2><p class="sub">'+esc(d.sous||"")+'</p><div class="rt-grid">'+edito+car+'</div>'+note;
@@ -42,10 +42,10 @@
       var fin=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4;
       if(fin) i=cards.length-1;
       ct.textContent=cards.length?(cards[i].querySelector(".rt-an").textContent+" · "+(i+1)+" sur "+cards.length):"";
-      pv.setAttribute("aria-disabled",fin?"true":"false"); nx.setAttribute("aria-disabled",tr.scrollLeft<=4?"true":"false");
+      nx.setAttribute("aria-disabled",fin?"true":"false"); pv.setAttribute("aria-disabled",tr.scrollLeft<=4?"true":"false");
     }
-    pv.addEventListener("click",function(){ tr.scrollBy({left:pas(),behavior:calme?"auto":"smooth"}); });
-    nx.addEventListener("click",function(){ tr.scrollBy({left:-pas(),behavior:calme?"auto":"smooth"}); });
+    pv.addEventListener("click",function(){ tr.scrollBy({left:-pas(),behavior:calme?"auto":"smooth"}); });
+    nx.addEventListener("click",function(){ tr.scrollBy({left:pas(),behavior:calme?"auto":"smooth"}); });
     tr.addEventListener("scroll",maj,{passive:true});
     window.addEventListener("resize",maj);
     maj();
