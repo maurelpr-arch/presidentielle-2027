@@ -41,6 +41,12 @@
       var ouvert=plus.hidden; plus.hidden=!ouvert; lire.setAttribute("aria-expanded",ouvert?"true":"false"); lire.textContent=ouvert?"Réduire":"Lire la suite";
     });
     nuage(sec.querySelector("#rt-cloud"),d);
+    /* Menu : « Le rétro » juste après « Dates clés » (barre du haut et barre fixe) */
+    document.querySelectorAll("nav.topnav,nav.stickbar").forEach(function(n){
+      var a=n.querySelector('a[href="#h-keys"]'); if(!a||n.querySelector('a[href="#h-retro"]')) return;
+      var li=a.parentElement, c=li.cloneNode(true), l=c.querySelector("a"); l.setAttribute("href","#h-retro"); l.textContent="Le rétro";
+      li.parentNode.insertBefore(c,li.nextSibling);
+    });
 
     var tr=sec.querySelector("#rt-track"), pv=sec.querySelector("#rt-prev"), nx=sec.querySelector("#rt-next"), ct=sec.querySelector("#rt-count");
     var cards=Array.prototype.slice.call(tr.children);
