@@ -108,9 +108,7 @@ html body .stat,html body .mo-card.mo-art,html body .mo-cap,
 html body .ag-map-main{background-color:#EFEFEF;background-image:none}
 html body .mo-dialog,html body .mo-dh{background-color:#fff;background-image:none}
 html body .chip{border-color:#D9D9D9}
-html body .flip:not(.is-dark){--a:#0A0A0A!important}
 html body .sub,html body header.top .ag-map-sub{color:#4A4A4A}
-html body .sem-flip .fhint a{color:#0A0A0A}
 html body .tn-links a:hover,html body .stickbar .sb-links a:hover{color:#000;border-bottom-color:#000}
 html body .tn-share a:hover,html body .tn-share button:hover{background:#000;border-color:#000;color:#fff}
 /* Macaron du titre (fond blanc) : disque noir, « A » blanc, la pastille jaune est le seul jaune, sans cercle noir. Sous le bandeau noir : anneau, « A » et pastille jaunes */
@@ -125,3 +123,5 @@ html body header.top .sem-bloc .section-h::after{content:"";display:block;height
 /* Étiquettes du semainier (Candidat, Parlement) et pastilles de la chronologie : noires (International reste en rouge) */
 html body .c-candidat,html body .c-parlement{--c:#0A0A0A}
 html body .ev{--c:#0A0A0A!important}
+/* Pied de page : macaron A (disque noir à liseré blanc, A blanc, pastille jaune) à la place du « ? » couronné (1er déc., soir) */
+html body footer.foot .foot-macaron .brand-dot{stroke:#000}

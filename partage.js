@@ -52,3 +52,14 @@
 
 /* « Dans le rétro » : charge le carrousel des slogans de présidentielles (retro.js, retro.json, retro.css). */
 (function(){ var s=document.createElement("script"); s.src="retro.js"; s.defer=true; document.body.appendChild(s); })();
+
+/* Pied de page : le macaron A (copie de celui du titre, liseré blanc sur le fond noir) remplace le « ? » couronné. */
+(function(){
+  var mk=document.querySelector(".brand-mark"), old=document.querySelector("footer.foot .foot-logo");
+  if(!mk||!old) return;
+  var c=mk.cloneNode(true), disc=c.querySelector("circle");
+  c.setAttribute("class","foot-logo foot-macaron");
+  c.removeAttribute("role"); c.removeAttribute("aria-label"); c.setAttribute("aria-hidden","true"); c.setAttribute("focusable","false");
+  if(disc){ disc.setAttribute("stroke","#fff"); disc.setAttribute("stroke-width","2.5"); }
+  old.parentNode.replaceChild(c,old);
+})();
