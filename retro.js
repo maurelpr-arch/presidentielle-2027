@@ -32,7 +32,7 @@
       '<button type="button" class="rt-btn" id="rt-next" aria-label="Élection plus ancienne"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
       '<div class="rt-track" id="rt-track" tabindex="0" role="region" aria-label="Slogans des présidentielles, de 2022 à 1965">'+(d.cartes||[]).map(carte).join("")+'</div></div>';
     var note='<p class="rt-note">'+esc(d.note||"")+(d.archive?' <a href="'+esc(d.archive.u)+'" target="_blank" rel="noopener">'+esc(d.archive.t)+'</a>.':'')+'</p>';
-    sec.innerHTML='<h2 class="section-h" id="h-retro">'+esc(d.titre||"Dans le rétro")+'</h2><p class="sub">'+esc(d.sous||"")+'</p><div class="rt-grid">'+edito+car+'</div><div id="rt-cloud"></div>'+note;
+    sec.innerHTML='<h2 class="section-h" id="h-retro">'+esc(d.titre||"Dans le rétro")+'</h2><p class="sub">'+esc(d.sous||"")+'</p><div class="rt-grid"><div class="rt-left">'+edito+'<div id="rt-cloud"></div></div>'+car+'</div>'+note;
     var ms=document.querySelector("section.mosaic");
     if(ms&&ms.parentNode) ms.parentNode.insertBefore(sec,ms); else (document.querySelector(".wrap")||document.body).appendChild(sec);
 
@@ -60,8 +60,8 @@
     maj();
   }
 
-  /* Nuage de mots : les mots des slogans relevés, taille selon le nombre de fois où le mot revient (mots outils exclus). Mots noirs sur fond blanc,
-     éclatés (grandes marges, départ de la spirale décalé selon le mot), sans chevauchement ; les mots rares restent lisibles (taille mini 22 px). */
+  /* Nuage de mots : petite vignette noire sous l'édito, mots blancs. Les 30 mots les plus fréquents des slogans relevés (mots outils exclus),
+     taille selon le nombre de fois où le mot revient, rapprochés et placés en spirale sans chevauchement ; les mots rares restent lisibles. */
   var OUTILS="le la les l de des du d un une et en à a au aux pour que qui c est ce ces cette se s n sur par dans ne pas ou où ni y il elle on nous vous ça sans".split(" ");
   function frequences(d){
     var cpt={}, total=0;
@@ -81,19 +81,20 @@
   function nuage(cont,d){
     if(!cont) return;
     var f=frequences(d); if(!f.liste.length) return;
+    var tous=f.liste.length; f.liste=f.liste.slice(0,30);
     var top=f.liste[0];
-    cont.innerHTML='<section class="rt-cloud" aria-labelledby="h-nuage"><span class="rt-kick">Le nuage de mots</span><h3 id="h-nuage">Les mots qui reviennent dans les slogans</h3>'+
-      '<p>Plus un mot est grand, plus il revient. Relevé sur '+f.total+' slogans, de 1965 à 2022 : « '+esc(top.m)+' » revient '+top.n+' fois.</p><div class="rt-svg"></div></section>';
+    cont.innerHTML='<section class="rt-cloud" aria-labelledby="h-nuage"><span class="rt-kick">Le nuage de mots</span><h3 id="h-nuage">Les mots qui reviennent</h3>'+
+      '<p>Plus un mot est grand, plus il revient. '+f.liste.length+' mots sur '+tous+', relevés dans '+f.total+' slogans de 1965 à 2022 : « '+esc(top.m)+' » revient '+top.n+' fois.</p><div class="rt-svg"></div></section>';
     var zone=cont.querySelector(".rt-svg"), derniere=0, cv=document.createElement("canvas").getContext("2d");
-    var NOIR="#0A0A0A";
+    var BLANC="#FFFFFF";
     function dessiner(){
       var W=Math.round(zone.clientWidth||cont.clientWidth||700); if(W<200||W===derniere) return; derniere=W;
-      var H=Math.round(W<640?Math.max(420,W*1.25):Math.max(360,Math.min(W*0.62,640))), k=Math.max(.7,Math.min(1.5,W/760)), res;
+      var H=Math.round(Math.max(300,Math.min(W*0.85,520))), k=Math.max(.75,Math.min(1.3,W/460)), res;
       for(var essai=0;essai<8;essai++){
         res=placer(W,H,k); if(res.rate===0) break; k*=.92;
       }
       var tspans=res.pose.map(function(p,i){
-        return '<text x="'+p.x.toFixed(1)+'" y="'+p.y.toFixed(1)+'" font-size="'+p.s.toFixed(1)+'" fill="'+NOIR+'">'+esc(p.m)+'</text>';
+        return '<text x="'+p.x.toFixed(1)+'" y="'+p.y.toFixed(1)+'" font-size="'+p.s.toFixed(1)+'" fill="'+BLANC+'">'+esc(p.m)+'</text>';
       }).join("");
       var lab=f.liste.slice(0,8).map(function(x){ return x.m+" ("+x.n+")"; }).join(", ");
       zone.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Nuage des mots les plus fréquents des slogans : '+esc(lab)+'">'+tspans+'</svg>';
@@ -102,17 +103,17 @@
     function placer(W,H,k){
       var nmax=top.n, pose=[], boites=[], rate=0;
       f.liste.forEach(function(x){
-        var s=(nmax>1?(22+74*Math.pow((x.n-1)/(nmax-1),0.6)):40)*k;
+        var s=(nmax>1?(16+44*Math.pow((x.n-1)/(nmax-1),0.6)):26)*k;
         cv.font="600 "+s+"px Newsreader, Georgia, serif";
-        var w=cv.measureText(x.m).width+26, h=s*1.0+14, ok=false, a0=alea(x.m)*6.2832;
+        var w=cv.measureText(x.m).width+12, h=s+8, ok=false, a0=alea(x.m)*6.2832;
         for(var t=0;t<3200&&!ok;t+=1){
-          var ang=a0+t*.33, ray=(x.n===nmax?0:40)+t*.9;
-          var cx=W/2+ray*Math.cos(ang)*1.9, cy=H/2+ray*Math.sin(ang);
+          var ang=a0+t*.33, ray=(x.n===nmax?0:10)+t*.5;
+          var cx=W/2+ray*Math.cos(ang)*1.5, cy=H/2+ray*Math.sin(ang);
           var bx=cx-w/2, by=cy-h/2;
           if(bx<0||by<0||bx+w>W||by+h>H) continue;
           var libre=true;
           for(var i=0;i<boites.length;i++){ var b=boites[i]; if(bx<b.x+b.w&&bx+w>b.x&&by<b.y+b.h&&by+h>b.y){ libre=false; break; } }
-          if(libre){ boites.push({x:bx,y:by,w:w,h:h}); pose.push({m:x.m,s:s,x:bx+13,y:by+7+s*.78}); ok=true; }
+          if(libre){ boites.push({x:bx,y:by,w:w,h:h}); pose.push({m:x.m,s:s,x:bx+6,y:by+4+s*.78}); ok=true; }
         }
         if(!ok) rate++;
       });
