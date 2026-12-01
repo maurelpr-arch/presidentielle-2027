@@ -1,4 +1,4 @@
-/* « Dans le rétro » (1er déc. 2026) : charte noir, gris uni, jaune guêpe ; cartes des élections en bleu, blanc, rouge (demande de Pierre). */
+/* « Dans le rétro » (1er déc. 2026) : cartes des élections sobres et identiques (noir sur gris), édito noir et jaune, nuage de mots noir sur blanc. */
 html body .retro{max-width:none;margin:34px 0 28px}
 html body .retro .section-h{margin-top:0}
 html body .retro .sub{margin:0 0 16px}
@@ -18,10 +18,10 @@ html body .rt-btn[aria-disabled="true"]{opacity:.3;cursor:default}
 html body .rt-btn:focus-visible,html body .rt-track:focus-visible{outline:3px solid #F2B90F;outline-offset:3px}
 html body .rt-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:8px;flex:1}
 html body .rt-card{flex:0 0 clamp(262px,44%,340px);scroll-snap-align:start;box-sizing:border-box;display:flex;flex-direction:column;background:#EFEFEF;border-radius:12px;overflow:hidden;min-width:0}
-html body .rt-aff{background:#000;color:#fff;border-top:6px solid #E1202D;padding:14px 16px 14px}
-html body .rt-an{display:block;font:600 40px/1 var(--display);color:#4C8DFF}
-html body .rt-slo{margin:10px 0 8px;font:600 22px/1.15 var(--display);color:#fff;text-wrap:balance}
-html body .rt-who{display:block;font:700 12px/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.86)}
+html body .rt-aff{background:#EFEFEF;color:#0A0A0A;border-top:5px solid #0A0A0A;border-bottom:1px solid #D9D9D9;padding:14px 16px 14px}
+html body .rt-an{display:block;font:600 40px/1 var(--display);color:#0A0A0A}
+html body .rt-slo{margin:10px 0 8px;font:600 22px/1.15 var(--display);color:#0A0A0A;text-wrap:balance}
+html body .rt-who{display:block;font:700 12px/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#4A4A4A}
 html body .rt-body{padding:12px 16px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
 html body .rt-body p{margin:0;font:400 14.5px/1.45 var(--body);color:#0A0A0A}
 html body .rt-elu{font-weight:700!important}
@@ -42,10 +42,10 @@ html body .retro .section-h::after{content:"";display:block;height:7px;margin:10
 html body .rt-more[hidden]{display:none}
 html body .rt-lire{all:unset;box-sizing:border-box;cursor:pointer;align-self:flex-start;margin:2px 0 12px;font:700 14px/1.2 var(--body);color:#fff;text-decoration:underline;text-underline-offset:3px}
 html body .rt-lire:focus-visible{outline:3px solid #F2B90F;outline-offset:3px}
-/* Carte du nuage de mots : fond noir, mots en bleu, blanc et rouge */
-html body .rt-cloud{box-sizing:border-box;margin-top:20px;background:#000;color:#fff;border-top:6px solid #E1202D;border-radius:12px;padding:18px 22px 16px}
-html body .rt-cloud h3{margin:6px 0 4px;font:600 clamp(24px,2.1vw,30px)/1.12 var(--display);color:#fff}
-html body .rt-cloud .rt-kick{color:#4C8DFF}
-html body .rt-cloud p{margin:0 0 10px;font:400 14.5px/1.45 var(--body);color:rgba(255,255,255,.86)}
+/* Nuage de mots : mots noirs sur le blanc de la page, sans cadre ni contour */
+html body .rt-cloud{box-sizing:border-box;margin-top:28px;background:none;color:#0A0A0A;border:0;border-radius:0;padding:0}
+html body .rt-cloud h3{margin:6px 0 4px;font:600 clamp(24px,2.1vw,30px)/1.12 var(--display);color:#0A0A0A}
+html body .rt-cloud .rt-kick{color:#4A4A4A}
+html body .rt-cloud p{margin:0 0 10px;font:400 14.5px/1.45 var(--body);color:#4A4A4A}
 html body .rt-cloud svg{display:block;width:100%;height:auto}
-html body .rt-cloud text{font-family:var(--display),Georgia,serif;font-weight:600}
+html body .rt-cloud text{font-family:var(--display),Georgia,serif;font-weight:600;fill:#0A0A0A}
