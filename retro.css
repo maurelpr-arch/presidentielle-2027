@@ -54,5 +54,5 @@ html body .rt-cloud svg{display:block;width:100%;max-width:460px;height:auto;mar
 html body .rt-cloud text{font-family:var(--display),Georgia,serif;font-weight:600;fill:#fff}
 /* « Ce qui a changé cette semaine » : cartes en noir sur gris, sans couleur (les autres cartes à retourner gardent leurs couleurs) */
 html body .sem-bloc .sem-flip:not(.is-dark):nth-child(n){--a:#0A0A0A!important}
-/* Tous les grands titres de section à la même taille (32 px) : le titre de l'agenda était à 22 px */
-html body #h-agenda{font-size:32px;letter-spacing:-.16px}
+/* Règle unique : tous les titres de section ont la même taille que le titre d'accroche « Qui sera le nouveau président… », à toutes les largeurs d'écran. */
+html body header.top .hero-q,html body header.top > h2.eyebrow,html body h2.eyebrow,html body h2.section-h,html body .ag-map-t{font-size:clamp(20px,2.9vw,42px)!important;line-height:1.12;letter-spacing:-.01em}
