@@ -113,12 +113,15 @@ html body .sub,html body header.top .ag-map-sub{color:#4A4A4A}
 html body .sem-flip .fhint a{color:#0A0A0A}
 html body .tn-links a:hover,html body .stickbar .sb-links a:hover{color:#000;border-bottom-color:#000}
 html body .tn-share a:hover,html body .tn-share button:hover{background:#000;border-color:#000;color:#fff}
-/* Macaron : disque noir, anneau et « A » jaunes, point jaune cerclé de noir (aussi dans le bandeau noir du haut) */
-html body .brand-dot{fill:#FFC20E;stroke:#000}
-html body .brand-mark circle:first-child,html body .maj-macaron circle:first-child{stroke:#FFC20E;stroke-width:2.5}
-html body .brand-mark text,html body .maj-macaron text{fill:#FFC20E}
-/* Tiret électrocardiogramme sous le titre : noir (le bleu électrique disparaît) */
-html body .brand-sub span{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 14' preserveAspectRatio='none'><path d='M0 7C4 1 8 1 12 7S20 13 24 7H26.500L29 1L32 13L34.500 4L36.500 7H40' fill='none' stroke='%23000000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/></svg>")}
+/* Macaron du titre (fond blanc) : disque noir, « A » blanc, la pastille jaune est le seul jaune, sans cercle noir. Sous le bandeau noir : anneau, « A » et pastille jaunes */
+html body .brand-dot{fill:#FFC20E;stroke:#fff}
+html body .maj-macaron .brand-dot{stroke:#000}
+html body .maj-macaron circle:first-child{stroke:#FFC20E;stroke-width:2.5}
+html body .maj-macaron text{fill:#FFC20E}
+/* Étincelle (tiret électrocardiogramme) devant la baseline : jaune */
+html body .brand-sub span{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 14' preserveAspectRatio='none'><path d='M0 7C4 1 8 1 12 7S20 13 24 7H26.500L29 1L32 13L34.500 4L36.500 7H40' fill='none' stroke='%23FFC20E' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/></svg>")}
+/* Filet en bandes obliques noir et jaune (clin d'œil à la guêpe) sous le titre « Ce qui a changé cette semaine » */
+html body header.top .sem-bloc .section-h::after{content:"";display:block;height:7px;margin:10px 0 12px;border-radius:2px;background:repeating-linear-gradient(135deg,#0A0A0A 0 10px,#FFC20E 10px 20px)}
 /* Étiquettes du semainier (Candidat, Parlement) et pastilles de la chronologie : noires (International reste en rouge) */
 html body .c-candidat,html body .c-parlement{--c:#0A0A0A}
 html body .ev{--c:#0A0A0A!important}
