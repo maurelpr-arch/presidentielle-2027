@@ -74,7 +74,7 @@ html body header.top .sem-bloc{max-width:none;margin:34px 0 8px}
 html body header.top .sem-bloc .section-h{margin-top:0}
 html body header.top .sem-bloc .sub{margin:0 0 16px}
 html body .sem-flip{height:auto;min-height:200px;display:flex}
-html body header.top .sem-bloc .flips.flips-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+html body header.top .sem-bloc .flips.flips-4{gap:16px}
 @media (max-width:560px){html body header.top .sem-bloc .flips.flips-4{grid-template-columns:minmax(0,1fr)}}
 html body .sem-flip .fig{white-space:nowrap;font-size:clamp(34px,4vw,46px)}
 html body .sem-flip .ft{font-size:clamp(19px,1.9vw,23px)}
@@ -125,3 +125,10 @@ html body .c-candidat,html body .c-parlement{--c:#0A0A0A}
 html body .ev{--c:#0A0A0A!important}
 /* Pied de page : macaron A (disque noir à liseré blanc, A blanc, pastille jaune) à la place du « ? » couronné (1er déc., soir) */
 html body footer.foot .foot-macaron .brand-dot{stroke:#000}
+
+/* Rangée « Ce qui a changé cette semaine » : une seule ligne de 4 cartes (2 par ligne sous 1000 px, 1 sous 560 px), comme les cartes à retourner ;
+   couleurs en alternance (vert, violet, rouge ; la 4e, noire, est la carte de promotion) et lien de la couleur de la carte. */
+html body .sem-flip:nth-child(1){--a:#0F6B63!important}
+html body .sem-flip:nth-child(2){--a:#5B3F8C!important}
+html body .sem-flip:nth-child(3){--a:#9B1C1C!important}
+html body .sem-flip:not(.is-dark) .fhint a{color:var(--a)}
