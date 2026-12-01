@@ -1,4 +1,4 @@
-/* « Dans le rétro » (1er déc. 2026) : carrousel des campagnes présidentielles (slogans, de 2022 à 1965) + édito + nuage de mots.
+/* « Dans le rétro » (1er déc. 2026) : carrousel des campagnes présidentielles (slogans, de 2022 à 1965) + édito.
    Données : retro.json. Les affiches ne sont pas reproduites (droits) : chaque carte renvoie vers une source qui les montre. Style : retro.css. */
 (function(){
   "use strict";
@@ -60,8 +60,7 @@
     maj();
   }
 
-  /* Nuage de mots : petite vignette noire sous l'édito, mots blancs. Les 30 mots les plus fréquents des slogans relevés (mots outils exclus),
-     taille selon le nombre de fois où le mot revient, rapprochés et placés en spirale sans chevauchement ; les mots rares restent lisibles. */
+  /* Nuage de mots : les mots des slogans relevés, taille selon le nombre de fois où le mot revient (mots outils exclus). Placement en spirale, sans chevauchement. */
   var OUTILS="le la les l de des du d un une et en à a au aux pour que qui c est ce ces cette se s n sur par dans ne pas ou où ni y il elle on nous vous ça sans".split(" ");
   function frequences(d){
     var cpt={}, total=0;
@@ -122,6 +121,15 @@
     (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(dessiner);
     var tm; window.addEventListener("resize",function(){ clearTimeout(tm); tm=setTimeout(dessiner,200); });
   }
+
+  /* Finitions (1er déc. 2026) : les deux dernières cartes noires de la colonne redeviennent grises, avec une couleur ; « À propos… » devient un grand titre. */
+  function finitions(){
+    var cols={"flip-2022":"#2F6FD0","flip-referendums":"#0F6B63"};
+    Object.keys(cols).forEach(function(id){ var f=document.getElementById(id); if(f){ f.classList.remove("is-dark"); f.style.setProperty("--a",cols[id]); f.style.removeProperty("--al"); } });
+    var h=document.getElementById("h-mosaic");
+    if(h&&!h.dataset.ok){ h.dataset.ok="1"; h.className="section-h"; h.textContent="À propos…"; }
+  }
+  finitions(); window.addEventListener("load",finitions); setTimeout(finitions,1500);
 
   fetch("retro.json",{cache:"no-store"}).then(function(r){ return r.ok?r.json():null; }).then(function(d){ if(d) build(d); }).catch(function(){});
 })();

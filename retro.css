@@ -37,8 +37,8 @@ html body .rt-note{margin:12px 0 0;font:400 12.5px/1.4 var(--body);color:#4A4A4A
 html body .rt-note a{color:#0A0A0A;font-weight:600;text-decoration:underline}
 @media (max-width:560px){html body .rt-card{flex-basis:84%}}
 @media (prefers-reduced-motion:reduce){html body .rt-track{scroll-behavior:auto}}
-/* Filet à rayures noir et jaune sous le titre, comme « Ce qui a changé cette semaine » */
-html body .retro .section-h::after{content:"";display:block;height:7px;margin:10px 0 12px;border-radius:2px;background:repeating-linear-gradient(135deg,#0A0A0A 0 10px,#FFC20E 10px 20px)}
+/* Filet à rayures noir et jaune sous le titre, comme « Ce qui a changé cette semaine » (aussi sous « À propos… ») */
+html body .retro .section-h::after,html body .mosaic>.section-h::after{content:"";display:block;height:7px;margin:10px 0 12px;border-radius:2px;background:repeating-linear-gradient(135deg,#0A0A0A 0 10px,#FFC20E 10px 20px)}
 /* Édito coupé : « Lire la suite » */
 html body .rt-more[hidden]{display:none}
 html body .rt-lire{all:unset;box-sizing:border-box;cursor:pointer;align-self:flex-start;margin:2px 0 12px;font:700 14px/1.2 var(--body);color:#fff;text-decoration:underline;text-underline-offset:3px}
