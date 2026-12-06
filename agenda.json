@@ -1,12 +1,6 @@
-{"maj":"2026-12-05T07:15+01:00",
+{"maj":"2026-12-06T07:14+01:00",
 "note":"Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
 "jours":{
-"2026-12-05":[
-{"c":"candidat","t":"Jean-Luc Mélenchon au Havre","q":"Meeting · Le Havre (Seine-Maritime), Docks Océane","x":"Meeting du candidat de La France insoumise.","l":"https://melenchon2027.fr/agenda-de-campagne/","s":"melenchon2027.fr","v":"Le Havre","ll":[49.49,0.11]},
-{"c":"candidat","t":"Bruno Retailleau à Élancourt","q":"Banquet de Noël LR · Élancourt (Yvelines), 18 h 30","x":"Le candidat est annoncé au banquet de Noël de la fédération Les Républicains des Yvelines.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Élancourt","ll":[48.78,1.96]},
-{"c":"parlement","t":"Sénat : immigration, solidarité, outre-mer","q":"Séance publique, samedi","x":"Examen des missions « Immigration, asile et intégration », « Solidarité, insertion et égalité des chances » et « Outre-mer ». Les missions reportées peuvent être examinées ensuite.","l":"https://www.senat.fr/ordre-du-jour/ordre-du-jour.html","s":"senat.fr"},
-{"c":"international","t":"Ormuz : un avion de chasse américain s’écrase","q":"Près du détroit d’Ormuz","x":"Un F-16 américain s’est écrasé près du détroit d’Ormuz. Le pilote a été récupéré ; la cause n’est pas confirmée.","l":"https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape","s":"aljazeera.com"}
-],
 "2026-12-06":[
 {"c":"candidat","t":"Raphaël Glucksmann lance sa campagne","q":"Meeting de lancement · Paris 19e, Paris Event Center","x":"Meeting de lancement de campagne du cofondateur de Place publique, porte de la Villette.","l":"https://glucks2027.fr/meeting/","s":"glucks2027.fr","v":"Paris","ll":[48.89,2.39]},
 {"c":"candidat","t":"Fabien Roussel en meeting à Avion","q":"Meeting · Avion (Pas-de-Calais), salle Jorion","x":"Premier grand meeting de campagne du candidat du Parti communiste français.","l":"https://www.horizonactu.fr/actualite-50403-presidentielles-2027-le-candidat-communiste-fabien-roussel-tiendra-son-premier-grand-meeting-a-avion-le-6-decembre","s":"horizonactu.fr","v":"Avion","ll":[50.41,2.83]},
