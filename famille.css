@@ -1,0 +1,58 @@
+/* Famille de sites (Pierre Maurel) : blanc, noir, un filet jaune discret.
+   Chargé en dernier. Ne touche ni aux données ni aux scripts. */
+html body{--card:#fff;--fam-line:#0A0A0A}
+
+/* 1. Bandeau du haut : sceau à gauche, menu des trois sites à droite */
+html body .famille-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0 12px;margin:0 0 4px;border-bottom:1px solid var(--fam-line)}
+html body .famille-bar .seal{display:block;line-height:0}
+html body .famille-bar .seal img{width:84px;height:84px;display:block}
+html body .famille-nav{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:flex-end}
+html body .famille-nav a,html body .famille-nav span{font:600 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:#0A0A0A;text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+html body .famille-nav a:hover{border-bottom-color:#F2B90F}
+html body .famille-nav [aria-current="page"]{border-bottom-color:#0A0A0A}
+html body .famille-nav .bientot{color:#4A4A4A}
+@media (max-width:640px){html body .famille-bar .seal img{width:60px;height:60px}html body .famille-nav{gap:2px 14px}html body .famille-nav a,html body .famille-nav span{font-size:11px;letter-spacing:.1em}}
+
+/* 2. Bandeau de mise à jour : blanc, texte noir, filet jaune */
+html body header.top>.majbox,html body header.top>#majbox{background-color:#fff;border-bottom:1px solid #0A0A0A}
+html body header.top .majbox .maj,html body header.top .majbox .maj time,html body header.top .majbox .changes,html body header.top .majbox .changes b,html body header.top .majbox .changes li::before{color:#0A0A0A}
+html body header.top .majbox .maj time{background:#F1F1EE}
+html body header.top>#majbox .cd{color:#0A0A0A}
+html body header.top>#majbox .cd .cd-n{color:#0A0A0A}
+html body header.top>#majbox .cd .cd-l strong{color:#0A0A0A}
+html body header.top>#majbox .cd .cd-l span{color:#4A4A4A}
+html body header.top>#majbox .cd .cd-bar{background:#E6E6E3}
+html body header.top>#majbox .cd .cd-bar u{background:#F2B90F}
+
+/* 3. Cartes : blanc, fin cadre noir, filet noir épais sur le dessus */
+html body .face,html body .front,html body .back,html body .key,html body .chip,html body .ev .box,html body .ev.major .box,html body .ag-card,html body .ag-static,html body .ag-detail,html body .stat,html body .mo-card.mo-art,html body .mo-cap,html body .edito{
+  background:#fff;background-image:none;border:1px solid #0A0A0A;border-top:4px solid #0A0A0A;border-radius:2px;box-shadow:none}
+html body .chip{border-top-width:1px;border-radius:999px}
+html body .ev .box{border:0}
+html body .ev.major .box{border-left:1px solid #0A0A0A}
+html body .mo-img{background:#fff;border:1px solid #0A0A0A;border-top:4px solid #0A0A0A;border-radius:2px}
+html body .mo-pic{background:#fff}
+html body .mo-card.mo-art.ag-edito{background:#fff;border:1px solid #0A0A0A;border-top:4px solid #0A0A0A}
+html body .ag-edito .mo-kick{color:#4A4A4A}
+html body .mo-art.ag-edito h3{color:#0A0A0A}
+html body .ag-edito .mo-more{color:#0A0A0A;border-top-color:#0A0A0A}
+
+/* 4. Pied de page : blanc, filet noir épais, logo noir */
+html body footer.foot{background:#fff;color:#0A0A0A;border-top:4px solid #0A0A0A}
+html body footer.foot>div,html body footer.foot a{color:#0A0A0A}
+html body footer.foot .foot-logo{filter:grayscale(1) invert(1)}
+
+/* 5. Carte « Qui fait ce site ? » */
+html body .signature{margin:40px 0 0;display:flex;justify-content:center}
+html body .sig-card{width:100%;max-width:640px;min-height:300px;text-align:left;cursor:pointer;background:#fff;border:1px solid #0A0A0A;border-top:5px solid #0A0A0A;border-radius:2px;padding:22px 24px;box-sizing:border-box;color:#0A0A0A;font:inherit}
+html body .sig-card:focus-visible{outline:3px solid #F2B90F;outline-offset:2px}
+html body .sig-face{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+html body .sig-face[hidden]{display:none}
+html body .sig-photo{width:200px;height:auto;flex:none}
+html body .sig-txt{flex:1 1 220px;min-width:0}
+html body .sig-k{font:600 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:#4A4A4A}
+html body .sig-t{margin:12px 0 0;font:600 28px/1.15 var(--display)}
+html body .sig-s{margin:10px 0 0;font:600 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:#4A4A4A}
+html body .sig-p{margin:14px 0 0;font:400 16px/1.55 var(--body)}
+html body .sig-go{display:inline-block;margin-top:20px;font:600 12px/1 var(--body);letter-spacing:.16em;border-bottom:2px solid #F2B90F;padding-bottom:4px}
+@media (prefers-reduced-motion:no-preference){html body .sig-face{animation:sigfade .35s ease}@keyframes sigfade{from{opacity:0}to{opacity:1}}}
