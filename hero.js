@@ -111,3 +111,9 @@
     else if(playing){clearTimeout(timer);timer=setTimeout(loop,T_CAND)}
   });
 })();
+
+/* Famille de sites de Pierre Maurel : charge la feuille de style et le script de la famille. */
+(function(){
+  var l=document.createElement("link");l.rel="stylesheet";l.href="famille.css";document.head.appendChild(l);
+  var s=document.createElement("script");s.src="famille.js";document.body.appendChild(s);
+})();
