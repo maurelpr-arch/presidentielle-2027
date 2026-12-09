@@ -1,13 +1,6 @@
-{"maj":"2026-12-08T07:30+01:00",
+{"maj":"2026-12-09T07:30+01:00",
 "note":"Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
 "jours":{
-"2026-12-08":[
-{"c":"candidat","t":"Nathalie Arthaud à Chambéry","q":"Réunion publique · Chambéry (Savoie), salle L’Embut","x":"Réunion publique de la candidate de Lutte ouvrière.","l":"https://lutte-ouvriere.org/journal/article/reunions-publiques-avec-nathalie-arthaud-210202.html","s":"lutte-ouvriere.org","v":"Chambéry","ll":[45.57,5.92]},
-{"c":"candidat","t":"Apéro de campagne à Périgueux","q":"Antoine Mikolajczak · Périgueux (Dordogne)","x":"Rencontre conviviale avec le candidat du parti Équinoxe.","l":"https://parti-equinoxe.fr/12734-2/","s":"parti-equinoxe.fr","v":"Périgueux","ll":[45.18,0.72]},
-{"c":"parlement","t":"Assemblée : budget de la Sécurité sociale","q":"Séance publique à 15 h","x":"Questions au Gouvernement, puis nouvelle lecture du projet de loi de financement de la Sécurité sociale pour 2027.","l":"https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf","s":"assemblee-nationale.fr"},
-{"c":"parlement","t":"Sénat : recherche, médias, seconde partie","q":"Séance publique dès 14 h","x":"Missions « Recherche et enseignement supérieur », « Médias, livre et industries culturelles » et « Monde combattant », puis début de la seconde partie du budget.","l":"https://www.senat.fr/ordre-du-jour/ordre-du-jour.html","s":"senat.fr"},
-{"c":"international","t":"Libye : sommet Turquie-Afrique à Tripoli","q":"8 et 9 décembre","x":"Le président turc Recep Tayyip Erdogan est attendu à Tripoli pour ce sommet, sa première visite en Libye depuis 2011.","l":"https://www.hurriyetdailynews.com/erdogan-to-pay-historic-libya-visit-to-attend-turkiye-africa-summit-229741","s":"hurriyetdailynews.com"}
-],
 "2026-12-09":[
 {"c":"candidat","t":"Nathalie Arthaud à Annonay","q":"Réunion publique · Annonay (Ardèche), gymnase du Zodiaque","x":"Réunion publique de la candidate de Lutte ouvrière.","l":"https://lutte-ouvriere.org/journal/article/reunions-publiques-avec-nathalie-arthaud-210202.html","s":"lutte-ouvriere.org","v":"Annonay","ll":[45.24,4.67]},
 {"c":"parlement","t":"Sénat : vote sur l’ensemble du budget 2027","q":"Séance publique · explications de vote à 16 h 30","x":"Après les questions d’actualité au Gouvernement (15 h), le Sénat vote sur l’ensemble du projet de loi de finances pour 2027, par scrutin public.","l":"https://www.senat.fr/ordre-du-jour/ordre-du-jour.html","s":"senat.fr"},
