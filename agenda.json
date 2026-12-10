@@ -1,12 +1,6 @@
-{"maj":"2026-12-09T07:30+01:00",
+{"maj":"2026-12-10T07:50+01:00",
 "note":"Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
 "jours":{
-"2026-12-09":[
-{"c":"candidat","t":"Nathalie Arthaud à Annonay","q":"Réunion publique · Annonay (Ardèche), gymnase du Zodiaque","x":"Réunion publique de la candidate de Lutte ouvrière.","l":"https://lutte-ouvriere.org/journal/article/reunions-publiques-avec-nathalie-arthaud-210202.html","s":"lutte-ouvriere.org","v":"Annonay","ll":[45.24,4.67]},
-{"c":"parlement","t":"Sénat : vote sur l’ensemble du budget 2027","q":"Séance publique · explications de vote à 16 h 30","x":"Après les questions d’actualité au Gouvernement (15 h), le Sénat vote sur l’ensemble du projet de loi de finances pour 2027, par scrutin public.","l":"https://www.senat.fr/ordre-du-jour/ordre-du-jour.html","s":"senat.fr"},
-{"c":"parlement","t":"Assemblée : questions au Gouvernement","q":"Séance publique à 14 h puis 15 h","x":"Questions au Gouvernement, puis accords internationaux en procédure simplifiée (France–Inde, UE–Vietnam…) et deux commissions mixtes paritaires (protection des enfants, devoir conjugal) soumises à vote solennel.","l":"https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf","s":"assemblee-nationale.fr"},
-{"c":"international","t":"États-Unis : décision de la banque centrale","q":"Réunion de la Fed des 8 et 9 décembre, Washington","x":"La Réserve fédérale conclut sa réunion de politique monétaire, suivie d’une conférence de presse.","l":"https://www.federalreserve.gov/newsevents/2026-december.htm","s":"federalreserve.gov"}
-],
 "2026-12-10":[
 {"c":"candidat","t":"Delphine Batho en Ardèche","q":"Déplacement · Basse-Ardèche (SICTOBA)","x":"Déplacement de la candidate de Génération Écologie, consacré à la réduction des déchets.","l":"https://www.delphinebatho.fr/agenda/deplacement-en-ardeche/","s":"delphinebatho.fr","v":"Ardèche","ll":[44.45,4.4]},
 {"c":"candidat","t":"Bruno Retailleau à Compiègne","q":"Réunion publique « À vous la parole » · Compiègne (Oise), 11 h 30","x":"Rendez-vous public du candidat Les Républicains, salles Saint-Nicolas.","l":"https://agenda.republicains.fr/online-form/6251dde3-a-vous-la-parole-compiegne","s":"agenda.republicains.fr","v":"Compiègne","ll":[49.42,2.83]},
@@ -14,7 +8,7 @@
 {"c":"candidat","t":"Bruno Retailleau à Marcq-en-Barœul","q":"« À vous la parole » · Marcq-en-Barœul (Nord), 18 h 30","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Marcq-en-Barœul","ll":[50.67,3.1]},
 {"c":"parlement","t":"Assemblée : journée du groupe Dem","q":"Séance publique dès 9 h","x":"Plusieurs textes, dont une proposition de loi constitutionnelle sur la motion de censure constructive.","l":"https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf","s":"assemblee-nationale.fr"},
 {"c":"parlement","t":"Sénat : journées réservées à deux groupes","q":"Séance publique dès 10 h 30","x":"Groupe CRCE-K : nationalisation d’ArcelorMittal France et distributeurs de billets. Groupe UNT : eau potable outre-mer et peines planchers.","l":"https://www.senat.fr/ordre-du-jour/ordre-du-jour.html","s":"senat.fr"},
-{"c":"international","t":"Prix Nobel de la paix à Oslo","q":"Cérémonie annuelle de remise","x":"Chaque 10 décembre, le prix Nobel de la paix est remis à Oslo.","l":"https://www.nobelprize.org/","s":"nobelprize.org"}
+{"c":"international","t":"Iran–États-Unis : crise du détroit d’Ormuz","q":"Dossier en cours","x":"Washington maintient son blocus des ports iraniens et a annoncé de nouvelles sanctions. L’Iran continue de viser la navigation dans le détroit d’Ormuz.","l":"https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality","s":"euronews.com"}
 ],
 "2026-12-11":[
 {"c":"candidat","t":"Bruno Retailleau à Saint-Martin-du-Vivier","q":"« À vous la parole » · Seine-Maritime, 12 h 30","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Saint-Martin-du-Vivier","ll":[49.47,1.16]},
@@ -33,7 +27,7 @@
 {"c":"candidat","t":"David Lisnard : grand meeting près de Lyon","q":"Eurexpo, près de Lyon · 15 h","x":"Meeting annoncé par le candidat de Nouvelle Énergie, dans un lieu de 3 000 à 5 000 places.","l":"https://www.lyonmag.com/article/154666/presidentielle-2027-david-lisnard-prepare-un-grand-meeting-a-lyon","s":"lyonmag.com","v":"Chassieu","ll":[45.73,4.95]},
 {"c":"candidat","t":"Jean-Luc Mélenchon au Robert","q":"Meeting · Le Robert (Martinique), 17 h","x":"Meeting du candidat de La France insoumise en Martinique.","l":"https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert","s":"melenchon2027.fr","v":"Le Robert","ll":[14.68,-60.94]},
 {"c":"candidat","t":"Marine Le Pen à Mayotte (2e jour)","q":"Visite annoncée · 12 et 13 décembre","x":"La visite annoncée de la candidate du Rassemblement national à Mayotte se poursuit.","l":"https://imazpress.com/selection-de-la-redaction/presidentielle-marine-le-pen-candidate-rn-extreme-droite-en-visite-a-la-reunion-et-a-mayotte","s":"imazpress.com","v":"Mayotte","ll":[-12.83,45.17]},
-{"c":"international","t":"Haïti : premier tour des élections générales","q":"Dimanche 13 décembre","x":"Le premier tour des élections générales est prévu en Haïti. Le calendrier est donné comme prévisionnel.","l":"https://www.jean-jaures.org/publication/le-calendrier-de-la-fin-dannee-2026/","s":"jean-jaures.org"}
+{"c":"international","t":"Haïti : le premier tour prévu ce jour est reporté","q":"Initialement fixé au 13 décembre","x":"Le Conseil électoral provisoire a renoncé à la date du 13 décembre et prépare un nouveau calendrier électoral.","l":"https://haitieconomie.com/elections-haiti/","s":"haitieconomie.com"}
 ],
 "2026-12-14":[
 {"c":"candidat","t":"Bruno Retailleau à Nuillé-sur-Vicoin","q":"« À vous la parole » · Mayenne, 12 h","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Nuillé-sur-Vicoin","ll":[47.99,-0.79]},
@@ -59,6 +53,7 @@
 ],
 "2026-12-17":[
 {"c":"candidat","t":"Bruno Retailleau à Valence","q":"« À vous la parole » · Valence (Drôme), 12 h","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Valence","ll":[44.93,4.89]},
+{"c":"candidat","t":"Bruno Retailleau à La Ciotat","q":"« À vous la parole » · salle Paul Éluard, 18 h 45","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"La Ciotat","ll":[43.17,5.6]},
 {"c":"parlement","t":"Assemblée : enseignement supérieur privé","q":"Séance publique, 9 h, 15 h et 21 h 30","x":"Suite de la proposition de loi sur la régulation de l’enseignement supérieur privé.","l":"https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf","s":"assemblee-nationale.fr"},
 {"c":"international","t":"Bruxelles : sommet européen","q":"17 et 18 décembre, Bruxelles","x":"Les dirigeants de l’Union européenne se réunissent en sommet à Bruxelles.","l":"https://www.brussels.be/european-summit","s":"brussels.be"}
 ],
@@ -66,5 +61,9 @@
 {"c":"candidat","t":"Bruno Retailleau à Sète","q":"« À vous la parole » · Sète, salle Georges Brassens, 16 h 45","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Sète","ll":[43.4,3.69]},
 {"c":"parlement","t":"Assemblée : enseignement supérieur privé","q":"Séance publique, 9 h, 15 h et 21 h 30","x":"Suite de l’examen de la proposition de loi sur la régulation de l’enseignement supérieur privé.","l":"https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf","s":"assemblee-nationale.fr"},
 {"c":"international","t":"Bruxelles : sommet européen (2e jour)","q":"17 et 18 décembre, Bruxelles","x":"Le sommet des dirigeants de l’Union européenne doit s’achever à Bruxelles.","l":"https://www.brussels.be/european-summit","s":"brussels.be"}
+],
+"2026-12-19":[
+{"c":"candidat","t":"Bruno Retailleau à Montaigu-Vendée","q":"« À vous la parole » · salle Dolia, 11 h","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Montaigu-Vendée","ll":[46.97,-1.31]},
+{"c":"international","t":"Ukraine : négociations de paix en attente","q":"Dossier en cours · aucune date fixée","x":"Ukrainiens, Européens et Américains se disent prêts à un nouveau cycle de pourparlers avec la Russie. Aucune date n’est arrêtée.","l":"https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/","s":"kyivindependent.com"}
 ]
 }}
