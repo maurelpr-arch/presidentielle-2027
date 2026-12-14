@@ -10,6 +10,13 @@
    Mieux vaut des photos pour tous les candidats, ou pour aucun. */
 (function(){
   "use strict";
+  /* la phrase d'accueil suit CANDS (le chiffre écrit dans index.html ne sert que de repli) */
+  var sub=document.querySelector(".hero-sub b");
+  if(sub&&typeof CANDS!=="undefined"&&CANDS.length){
+    var F=["Nathalie Arthaud","Selma Labib","Marine Tondelier","Delphine Batho","Marine Le Pen","Natacha Polony","Clara Egger","Mira Markovic"];
+    var nf=CANDS.filter(function(c){return F.indexOf(c[0])>=0}).length;
+    sub.textContent=CANDS.length+" candidats et candidates déclarés, "+nf+" femmes, "+(CANDS.length-nf)+" hommes";
+  }
   var stage=document.getElementById("hero-stage");
   var steps=document.getElementById("hero-steps");
   var btnPlay=document.getElementById("hero-play");
