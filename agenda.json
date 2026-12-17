@@ -1,37 +1,27 @@
-{"maj":"2026-12-16T07:15+01:00",
+{"maj":"2026-12-17T07:15+01:00",
 "note":"Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
 "jours":{
-"2026-12-16":[
-{"c":"candidat","t":"Édouard Philippe à Pessac","q":"Réunion publique · Pessac (Gironde)","x":"Réunion publique du candidat d’Horizons.","l":"https://action.edouardphilippe.fr/fr/online-form/10d94d4b-reunion-publique-ep-pessac","s":"action.edouardphilippe.fr","v":"Pessac","ll":[44.81,-0.63]},
-{"c":"candidat","t":"Marine Le Pen à La Réunion (dernier jour)","q":"Visite annoncée · 14 au 16 décembre","x":"Dernier jour de la visite, avec une étape annoncée à Saint-Pierre auprès du monde agricole.","l":"https://www.linfo.re/la-reunion/societe/marine-le-pen-attendue-a-la-reunion-ce-lundi-pour-une-visite-de-trois-jours","s":"linfo.re","v":"La Réunion","ll":[-21.12,55.53]},
-{"c":"candidat","t":"Nathalie Arthaud à Lanester","q":"Réunion publique · salle Tam-Tam, 19 h","x":"Réunion publique de la candidate de Lutte ouvrière.","l":"https://lutte-ouvriere.org/journal/article/reunions-publiques-avec-nathalie-arthaud-210554.html","s":"lutte-ouvriere.org","v":"Lanester","ll":[47.76,-3.34]},
-{"c":"candidat","t":"Francis Lalanne à Saint-Cyr-l’École","q":"Réunion publique · salle des fêtes, 20 h","x":"Réunion publique annoncée par la campagne du candidat ; entrée libre.","l":"https://www.infosyvelines.fr/articles/saint-cyr-lecole-ecole-francis-lalanne-dieudonne-reunion","s":"infosyvelines.fr","v":"Saint-Cyr-l’École","ll":[48.8,2.07]},
-{"c":"candidat","t":"Éric Zemmour à Port-Saint-Père","q":"Réunion publique · près de Nantes, 20 h (adresse aux inscrits)","x":"Échange avec le public organisé par le candidat de Reconquête.","l":"https://www.ericzemmour.fr/","s":"ericzemmour.fr","v":"Port-Saint-Père","ll":[47.13,-1.75]},
-{"c":"parlement","t":"Assemblée : quatre motions de censure et budgets","q":"Motions de censure dès 9 h ; logement à 15 h et 21 h 30","x":"Quatre motions de censure sur les budgets 2027, puis nouvelle lecture du texte sur le logement. Lecture définitive des budgets possible à 19 h 45.","l":"https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf","s":"assemblee-nationale.fr"},
-{"c":"parlement","t":"Sénat : questions au Gouvernement et budgets","q":"Questions au Gouvernement à 15 h 15, puis séance","x":"Après les questions, nouvelle lecture des budgets 2027 s’ils sont transmis, puis accords internationaux.","l":"https://www.senat.fr/ordre-du-jour/ordre-du-jour.html","s":"senat.fr"},
-{"c":"international","t":"UE–Inde : accord de libre-échange à Bruxelles","q":"16 décembre, Bruxelles ; sommet sur l’Ukraine en soirée","x":"La signature de l’accord commercial avec l’Inde est prévue pendant la visite de Narendra Modi. Les dirigeants de l’UE doivent ensuite se réunir sur l’Ukraine.","l":"https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal","s":"aljazeera.com"}
-],
 "2026-12-17":[
-{"c":"candidat","t":"Bruno Retailleau à Valence","q":"« À vous la parole » · Valence (Drôme), 12 h","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Valence","ll":[44.93,4.89]},
+{"c":"candidat","t":"Bruno Retailleau à Valence","q":"« À vous la parole » · stade Georges-Pompidou, 12 h","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Valence","ll":[44.93,4.89]},
 {"c":"candidat","t":"Bruno Retailleau à La Ciotat","q":"« À vous la parole » · salle Paul Éluard, 18 h 45","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"La Ciotat","ll":[43.17,5.6]},
 {"c":"candidat","t":"Jean-Luc Mélenchon à Capesterre-Belle-Eau","q":"Meeting · Capesterre-Belle-Eau (Guadeloupe), 19 h","x":"Meeting du candidat de La France insoumise en Guadeloupe.","l":"https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-a-capesterre-belle-eau","s":"melenchon2027.fr","v":"Capesterre-Belle-Eau","ll":[16.04,-61.57]},
 {"c":"candidat","t":"Nathalie Arthaud à Saint-Brieuc","q":"Réunion publique · salle de Robien, 19 h","x":"Réunion publique de la candidate de Lutte ouvrière.","l":"https://lutte-ouvriere.org/journal/article/reunions-publiques-avec-nathalie-arthaud-210554.html","s":"lutte-ouvriere.org","v":"Saint-Brieuc","ll":[48.51,-2.77]},
 {"c":"candidat","t":"Francis Lalanne à Chantilly","q":"Réunion publique · Espace Bouteiller, 20 h","x":"Réunion publique annoncée par la campagne du candidat.","l":"https://dieudolalanne2027.com/la-tournee/","s":"dieudolalanne2027.com","v":"Chantilly","ll":[49.19,2.46]},
-{"c":"parlement","t":"Assemblée : suite de l’ordre du jour","q":"Séance publique, 9 h, 15 h et 21 h 30","x":"Suite des textes inscrits dans la semaine, dont la relance du logement et la décentralisation.","l":"https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf","s":"assemblee-nationale.fr"},
 {"c":"parlement","t":"Sénat : commissions mixtes paritaires","q":"Séance publique dès 10 h 30","x":"Protection de l’enfance, victimes de violences sexistes et sexuelles, fin du devoir conjugal et épargne salariale, puis stationnement gratuit à l’hôpital.","l":"https://www.senat.fr/ordre-du-jour/ordre-du-jour.html","s":"senat.fr"},
-{"c":"international","t":"Volodymyr Zelensky attendu à Bruxelles","q":"17 décembre, Bruxelles · réunion de travail","x":"Le président ukrainien est invité à rencontrer les présidents du Conseil européen et de la Commission.","l":"https://www.kyivpost.com/post/92798","s":"kyivpost.com"}
+{"c":"international","t":"Volodymyr Zelensky à Bruxelles","q":"17 décembre · institutions européennes et siège de l’OTAN","x":"Le président ukrainien doit retrouver les dirigeants de l’UE, puis être reçu par le secrétaire général de l’OTAN.","l":"https://www.nato.int/en/news-and-events/events/media-advisories/2026/12/16/nato-secretary-general-to-meet-the-president-of-ukraine","s":"nato.int"}
 ],
 "2026-12-18":[
 {"c":"candidat","t":"Bruno Retailleau à Nîmes","q":"« À vous la parole » · Maison des professions libérales, 12 h","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Nîmes","ll":[43.84,4.36]},
 {"c":"candidat","t":"Bruno Retailleau à Sète","q":"« À vous la parole » · Sète, salle Georges Brassens, 16 h 45","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Sète","ll":[43.4,3.69]},
-{"c":"candidat","t":"Édouard Philippe à Laon","q":"Réunion publique · Laon (Aisne), 18 h 30","x":"Réunion publique du candidat d’Horizons.","l":"https://action.edouardphilippe.fr/online-form/8a250076-reunion-publique-ep-laon","s":"action.edouardphilippe.fr","v":"Laon","ll":[49.56,3.62]},
+{"c":"candidat","t":"Édouard Philippe à Laon","q":"Réunion publique · Maison des arts et loisirs, 18 h 30","x":"Réunion publique du candidat d’Horizons.","l":"https://action.edouardphilippe.fr/online-form/8a250076-reunion-publique-ep-laon","s":"action.edouardphilippe.fr","v":"Laon","ll":[49.56,3.62]},
 {"c":"candidat","t":"Juan Branco à Verdun","q":"Conférence · Les Jardins du Mess, 17 h 30","x":"Conférence du candidat ; ouverture des portes à 17 h.","l":"https://ruches.org/agenda/conference-juan-branco-verdun-2026-12-18","s":"ruches.org","v":"Verdun","ll":[49.16,5.38]},
 {"c":"candidat","t":"Marine Le Pen à Colmar","q":"Banquet de Noël · Parc des expositions, 19 h","x":"Banquet en présence de la candidate du Rassemblement national, sur inscription payante.","l":"https://inscription.marinelepen.com/c-5579/colmar-marinelepen","s":"inscription.marinelepen.com","v":"Colmar","ll":[48.08,7.36]},
-{"c":"parlement","t":"Assemblée : suite de l’ordre du jour","q":"Séance publique, 9 h, 15 h et 21 h 30","x":"Suite des textes inscrits dans la semaine. Le Sénat ne siège pas.","l":"https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf","s":"assemblee-nationale.fr"},
-{"c":"international","t":"Budget de l’UE : décision renvoyée à janvier","q":"Dossier en cours","x":"Le sommet prévu les 17 et 18 décembre n’aura pas lieu. La négociation sur le budget 2028-2034 doit reprendre dans la seconde moitié de janvier.","l":"https://www.eurointegration.com.ua/eng/news/2026/12/10/7251838/","s":"eurointegration.com.ua"}
+{"c":"parlement","t":"Assemblée : motions de censure et adoption des budgets","q":"Séance publique à 16 h","x":"Quatre motions de censure sur la lecture définitive des budgets 2027. Le Sénat ne siège pas.","l":"https://www.assemblee-nationale.fr/dyn/static/seance/feuille-verte.pdf","s":"assemblee-nationale.fr"},
+{"c":"international","t":"ONU : toujours pas de successeur à Guterres","q":"Dossier en cours","x":"Le Conseil de sécurité n’a pas trouvé d’accord au 11e vote indicatif, le 16 décembre. Le mandat d’António Guterres s’achève le 31.","l":"https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/","s":"passblue.com"}
 ],
 "2026-12-19":[
 {"c":"candidat","t":"Bruno Retailleau à Montaigu-Vendée","q":"« À vous la parole » · salle Dolia, 11 h","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Montaigu-Vendée","ll":[46.97,-1.31]},
+{"c":"candidat","t":"Édouard Philippe à Templeuve-en-Pévèle","q":"Visite annoncée · heure non précisée","x":"Visite du candidat d’Horizons dans le Nord.","l":"https://votons-2027.fr/agenda","s":"votons-2027.fr","v":"Templeuve-en-Pévèle","ll":[50.53,3.18]},
 {"c":"international","t":"Ukraine : trois trêves de fin d’année annoncées","q":"Dossier en cours","x":"Kiev et Moscou ont confirmé des pauses des combats du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier.","l":"https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996","s":"arabnews.pk"}
 ],
 "2026-12-20":[
@@ -39,7 +29,7 @@
 ],
 "2026-12-21":[
 {"c":"candidat","t":"Bruno Retailleau à Saint-Max","q":"« À vous la parole » · Meurthe-et-Moselle, 19 h 30","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Saint-Max","ll":[48.7,6.21]},
-{"c":"candidat","t":"Édouard Philippe à Colmar","q":"Réunion publique · Colmar (heure à confirmer)","x":"Réunion publique du candidat d’Horizons, annoncée par la presse locale.","l":"https://www.colmarinfo.com/2026/12/phil-umbdenstock-12122026-entre-eric.html","s":"colmarinfo.com","v":"Colmar","ll":[48.08,7.36]},
+{"c":"candidat","t":"Édouard Philippe à Colmar","q":"Réunion publique · salle des Familles, 18 h 45","x":"Réunion publique du candidat d’Horizons, suivie de questions de la salle.","l":"https://www.newsminimalist.com/articles/edouard-philippe-to-hold-colmar-meeting-december-21-as-bruno-retailleau-cancels-visit-8c76d818","s":"newsminimalist.com","v":"Colmar","ll":[48.08,7.36]},
 {"c":"international","t":"Israël : les débuts du gouvernement Eisenkot","q":"Dossier en cours","x":"Le nouveau Premier ministre, investi le 11 décembre, succède à Benyamin Netanyahou. Iran et Gaza figurent parmi les dossiers ouverts.","l":"https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel","s":"aljazeera.com"}
 ],
 "2026-12-22":[
@@ -48,13 +38,15 @@
 {"c":"international","t":"Serbie : présidentielle anticipée en vue","q":"Vote le 27 décembre","x":"La campagne se poursuit avant l’élection du président, convoquée après les législatives d’octobre.","l":"https://vreme.com/en/vesti/rik-zreb-redosled-kandidata-predsednicki-izbori-srbija/","s":"vreme.com"}
 ],
 "2026-12-23":[
-{"c":"candidat","t":"Bruno Retailleau à Colmar","q":"« À vous la parole » · salle des Catherinettes, 12 h","x":"Rendez-vous « À vous la parole » du candidat Les Républicains.","l":"https://www.avecretailleau.fr/direct","s":"avecretailleau.fr","v":"Colmar","ll":[48.08,7.36]},
 {"c":"international","t":"Ukraine : veille de la trêve de Noël annoncée","q":"Entrée en vigueur prévue le 24 décembre","x":"La première des trois trêves confirmées par les deux camps doit courir du 24 au 26 décembre.","l":"https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996","s":"arabnews.pk"}
 ],
 "2026-12-24":[
 {"c":"international","t":"Ukraine : début prévu de la trêve de Noël","q":"24 au 26 décembre","x":"Les deux camps ont confirmé une pause des combats pour les fêtes. Son respect reste à vérifier.","l":"https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996","s":"arabnews.pk"}
 ],
 "2026-12-25":[
-{"c":"international","t":"Serbie : présidentielle anticipée dimanche","q":"Vote le 27 décembre","x":"Les Serbes sont appelés à élire leur président ; l’ancien chef de l’État Aleksandar Vucic appelle au boycott.","l":"https://www.bluewin.ch/en/news/vucic-calls-for-a-boycott-of-the-presidential-election-li.3697779","s":"bluewin.ch"}
+{"c":"international","t":"Ukraine : trêve de Noël prévue jusqu’au 26","q":"24 au 26 décembre","x":"La pause des combats confirmée par Kiev et Moscou doit se poursuivre ce jour-là. Son respect reste à vérifier.","l":"https://www.thejournal.ie/ceasefire-russia-ukraine-christmas-period-7258768-Dec2026/","s":"thejournal.ie"}
+],
+"2026-12-26":[
+{"c":"international","t":"Serbie : présidentielle anticipée demain","q":"Vote le 27 décembre","x":"Les Serbes élisent leur président dimanche. L’ancien parti au pouvoir ne présente pas de candidat.","l":"https://balkaninsight.com/2026/12/04/serbias-former-ruling-party-to-boycott-presidential-election/bi/","s":"balkaninsight.com"}
 ]
 }}
