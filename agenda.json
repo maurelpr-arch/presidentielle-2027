@@ -1,51 +1,15 @@
 {
- "maj": "2026-12-19T07:30+01:00",
+ "maj": "2026-12-20T07:40+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-19": [
-   {
-    "c": "candidat",
-    "t": "Bruno Retailleau à Montaigu-Vendée",
-    "q": "« À vous la parole » · salle Dolia, 11 h",
-    "x": "Rendez-vous « À vous la parole » du candidat Les Républicains.",
-    "l": "https://www.avecretailleau.fr/direct",
-    "s": "avecretailleau.fr",
-    "v": "Montaigu-Vendée",
-    "ll": [
-     46.97,
-     -1.31
-    ]
-   },
-   {
-    "c": "candidat",
-    "t": "Édouard Philippe à Templeuve-en-Pévèle",
-    "q": "Visite annoncée · heure non précisée",
-    "x": "Visite du candidat d’Horizons dans le Nord.",
-    "l": "https://votons-2027.fr/agenda",
-    "s": "votons-2027.fr",
-    "v": "Templeuve-en-Pévèle",
-    "ll": [
-     50.53,
-     3.18
-    ]
-   },
-   {
-    "c": "international",
-    "t": "Ukraine : trois trêves de fin d’année annoncées",
-    "q": "Dossier en cours",
-    "x": "Kiev et Moscou ont confirmé des pauses des combats du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
-    "l": "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996",
-    "s": "arabnews.pk"
-   }
-  ],
   "2026-12-20": [
    {
     "c": "international",
-    "t": "Iran–États-Unis : crise du détroit d’Ormuz",
+    "t": "Iran–États-Unis : blocus et détroit d’Ormuz",
     "q": "Dossier en cours",
-    "x": "Le blocus américain des ports iraniens se poursuit. Téhéran annonce de nouvelles restrictions de passage à partir du 1er janvier.",
-    "l": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/",
-    "s": "thedefensepost.com"
+    "x": "Téhéran affirme avoir engagé des mesures pour briser le blocus naval américain de ses ports. Washington maintient le blocus.",
+    "l": "https://aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+    "s": "aljazeera.com"
    }
   ],
   "2026-12-21": [
@@ -196,6 +160,26 @@
     "x": "Kiev et Moscou ont confirmé une deuxième pause des combats, suivie d’une troisième du 6 au 8 janvier.",
     "l": "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996",
     "s": "arabnews.pk"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "c": "international",
+    "t": "Iran : interdiction d’Ormuz aux navires touchant Israël dès le 1er janvier",
+    "q": "Entrée en vigueur annoncée le 1er janvier 2027",
+    "x": "Téhéran a annoncé que les navires faisant escale dans des ports israéliens seront exclus du détroit pendant 24 mois à partir du 1er janvier.",
+    "l": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/",
+    "s": "thedefensepost.com"
+   }
+  ],
+  "2026-12-31": [
+   {
+    "c": "international",
+    "t": "ONU : fin du mandat d’Antonio Guterres",
+    "q": "31 décembre",
+    "x": "Le mandat du secrétaire général s’achève ce jour. Le Conseil de sécurité n’a pas encore désigné de successeur.",
+    "l": "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/",
+    "s": "passblue.com"
    }
   ]
  }
