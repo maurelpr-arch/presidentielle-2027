@@ -1,17 +1,7 @@
 {
- "maj": "2026-12-20T07:40+01:00",
+ "maj": "2026-12-21T07:30+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-20": [
-   {
-    "c": "international",
-    "t": "Iran–États-Unis : blocus et détroit d’Ormuz",
-    "q": "Dossier en cours",
-    "x": "Téhéran affirme avoir engagé des mesures pour briser le blocus naval américain de ses ports. Washington maintient le blocus.",
-    "l": "https://aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
-    "s": "aljazeera.com"
-   }
-  ],
   "2026-12-21": [
    {
     "c": "candidat",
@@ -180,6 +170,16 @@
     "x": "Le mandat du secrétaire général s’achève ce jour. Le Conseil de sécurité n’a pas encore désigné de successeur.",
     "l": "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/",
     "s": "passblue.com"
+   }
+  ],
+  "2027-01-01": [
+   {
+    "c": "international",
+    "t": "Iran : interdiction d’Ormuz aux navires touchant Israël en vigueur",
+    "q": "Entrée en vigueur annoncée le 1er janvier 2027",
+    "x": "L’Iran a annoncé que les navires faisant escale dans un port israélien seront interdits dans le détroit d’Ormuz pendant 24 mois à compter de cette date.",
+    "l": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/",
+    "s": "thedefensepost.com"
    }
   ]
  }
