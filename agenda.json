@@ -1,51 +1,7 @@
 {
- "maj": "2026-12-21T07:30+01:00",
+ "maj": "2026-12-22T07:40+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-21": [
-   {
-    "c": "candidat",
-    "t": "Bruno Retailleau à Saint-Max",
-    "q": "« À vous la parole » · Meurthe-et-Moselle, 19 h 30",
-    "x": "Rendez-vous « À vous la parole » du candidat Les Républicains.",
-    "l": "https://www.avecretailleau.fr/direct",
-    "s": "avecretailleau.fr",
-    "v": "Saint-Max",
-    "ll": [
-     48.7,
-     6.21
-    ]
-   },
-   {
-    "c": "candidat",
-    "t": "Édouard Philippe à Colmar",
-    "q": "Réunion publique · salle des Familles, 18 h 45",
-    "x": "Réunion publique du candidat d’Horizons, suivie de questions de la salle.",
-    "l": "https://www.newsminimalist.com/articles/edouard-philippe-to-hold-colmar-meeting-december-21-as-bruno-retailleau-cancels-visit-8c76d818",
-    "s": "newsminimalist.com",
-    "v": "Colmar",
-    "ll": [
-     48.08,
-     7.36
-    ]
-   },
-   {
-    "c": "parlement",
-    "t": "Parlement : pause des séances de fin d’année",
-    "q": "Sénat : suspension du 21 décembre au 3 janvier",
-    "x": "Le Sénat reprend ses séances le 5 janvier. L’Assemblée nationale n’affiche aucune séance avant cette date.",
-    "l": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html",
-    "s": "senat.fr"
-   },
-   {
-    "c": "international",
-    "t": "Israël : les débuts du gouvernement Eisenkot",
-    "q": "Dossier en cours",
-    "x": "Le nouveau Premier ministre, investi le 11 décembre, succède à Benyamin Netanyahou. Iran et Gaza figurent parmi les dossiers ouverts.",
-    "l": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
-    "s": "aljazeera.com"
-   }
-  ],
   "2026-12-22": [
    {
     "c": "candidat",
@@ -180,6 +136,16 @@
     "x": "L’Iran a annoncé que les navires faisant escale dans un port israélien seront interdits dans le détroit d’Ormuz pendant 24 mois à compter de cette date.",
     "l": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/",
     "s": "thedefensepost.com"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "c": "international",
+    "t": "Ukraine : fin prévue de la trêve du Nouvel An",
+    "q": "31 décembre au 2 janvier",
+    "x": "La deuxième pause des combats confirmée par Kiev et Moscou doit s’achever. Une troisième est annoncée du 6 au 8 janvier.",
+    "l": "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996",
+    "s": "arabnews.pk"
    }
   ]
  }
