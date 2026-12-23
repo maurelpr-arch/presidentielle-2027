@@ -1,43 +1,7 @@
 {
- "maj": "2026-12-22T07:40+01:00",
+ "maj": "2026-12-23T07:45+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-22": [
-   {
-    "c": "candidat",
-    "t": "Bruno Retailleau à Belfort",
-    "q": "« À vous la parole » · salle des fêtes, 12 h",
-    "x": "Rendez-vous « À vous la parole » du candidat Les Républicains.",
-    "l": "https://www.avecretailleau.fr/direct",
-    "s": "avecretailleau.fr",
-    "v": "Belfort",
-    "ll": [
-     47.64,
-     6.86
-    ]
-   },
-   {
-    "c": "candidat",
-    "t": "Bruno Retailleau à Reichstett",
-    "q": "« À vous la parole » · salle des fêtes, 18 h 30",
-    "x": "Rendez-vous « À vous la parole » du candidat Les Républicains.",
-    "l": "https://www.avecretailleau.fr/direct",
-    "s": "avecretailleau.fr",
-    "v": "Reichstett",
-    "ll": [
-     48.65,
-     7.75
-    ]
-   },
-   {
-    "c": "international",
-    "t": "Serbie : présidentielle anticipée en vue",
-    "q": "Vote le 27 décembre",
-    "x": "La campagne se poursuit avant l’élection du président, convoquée après les législatives d’octobre.",
-    "l": "https://vreme.com/en/vesti/rik-zreb-redosled-kandidata-predsednicki-izbori-srbija/",
-    "s": "vreme.com"
-   }
-  ],
   "2026-12-23": [
    {
     "c": "international",
@@ -146,6 +110,16 @@
     "x": "La deuxième pause des combats confirmée par Kiev et Moscou doit s’achever. Une troisième est annoncée du 6 au 8 janvier.",
     "l": "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996",
     "s": "arabnews.pk"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "c": "international",
+    "t": "Ukraine : troisième trêve annoncée du 6 au 8 janvier",
+    "q": "6 au 8 janvier",
+    "x": "Après celles de Noël et du Nouvel An, Moscou a annoncé une pause des combats pour Noël orthodoxe. Son respect reste à vérifier.",
+    "l": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+    "s": "aljazeera.com"
    }
   ]
  }
