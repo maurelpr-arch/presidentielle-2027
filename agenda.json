@@ -1,17 +1,7 @@
 {
- "maj": "2026-12-23T07:45+01:00",
+ "maj": "2026-12-24T07:30+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-23": [
-   {
-    "c": "international",
-    "t": "Ukraine : veille de la trêve de Noël annoncée",
-    "q": "Entrée en vigueur prévue le 24 décembre",
-    "x": "La première des trois trêves confirmées par les deux camps doit courir du 24 au 26 décembre.",
-    "l": "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996",
-    "s": "arabnews.pk"
-   }
-  ],
   "2026-12-24": [
    {
     "c": "international",
@@ -55,11 +45,11 @@
   "2026-12-28": [
    {
     "c": "international",
-    "t": "ONU : dernière semaine du mandat de Guterres",
-    "q": "Dossier en cours",
-    "x": "Son mandat s’achève le 31 décembre. Le Conseil de sécurité n’a pas encore désigné de successeur.",
-    "l": "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/",
-    "s": "passblue.com"
+    "t": "ONU : Catherine Pollard recommandée pour l’intérim",
+    "q": "Intérim du 1er janvier au 28 février",
+    "x": "Le Conseil de sécurité l’a recommandée le 21 décembre, faute d’accord sur un successeur à Antonio Guterres. Sa nomination relève de l’Assemblée générale.",
+    "l": "https://aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+    "s": "aljazeera.com"
    }
   ],
   "2026-12-29": [
@@ -87,9 +77,9 @@
     "c": "international",
     "t": "ONU : fin du mandat d’Antonio Guterres",
     "q": "31 décembre",
-    "x": "Le mandat du secrétaire général s’achève ce jour. Le Conseil de sécurité n’a pas encore désigné de successeur.",
-    "l": "https://passblue.com/2026/12/16/g20-summit-fails-to-break-deadlock-over-un-chief-selection/",
-    "s": "passblue.com"
+    "x": "Antonio Guterres quitte ses fonctions après dix ans. Catherine Pollard est prévue pour assurer l’intérim dès le 1er janvier.",
+    "l": "https://aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+    "s": "aljazeera.com"
    }
   ],
   "2027-01-01": [
@@ -119,6 +109,16 @@
     "q": "6 au 8 janvier",
     "x": "Après celles de Noël et du Nouvel An, Moscou a annoncé une pause des combats pour Noël orthodoxe. Son respect reste à vérifier.",
     "l": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+    "s": "aljazeera.com"
+   }
+  ],
+  "2027-01-04": [
+   {
+    "c": "international",
+    "t": "ONU : premiers jours de l’intérim de Catherine Pollard",
+    "q": "Intérim jusqu’au 28 février",
+    "x": "Le choix d’un secrétaire général permanent reste ouvert. La résolution exclut que Catherine Pollard soit retenue pour le poste.",
+    "l": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
     "s": "aljazeera.com"
    }
   ]
