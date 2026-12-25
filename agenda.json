@@ -1,17 +1,7 @@
 {
- "maj": "2026-12-24T07:30+01:00",
+ "maj": "2026-12-25T07:30+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-24": [
-   {
-    "c": "international",
-    "t": "Ukraine : début prévu de la trêve de Noël",
-    "q": "24 au 26 décembre",
-    "x": "Les deux camps ont confirmé une pause des combats pour les fêtes. Son respect reste à vérifier.",
-    "l": "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996",
-    "s": "arabnews.pk"
-   }
-  ],
   "2026-12-25": [
    {
     "c": "international",
@@ -120,6 +110,29 @@
     "x": "Le choix d’un secrétaire général permanent reste ouvert. La résolution exclut que Catherine Pollard soit retenue pour le poste.",
     "l": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
     "s": "aljazeera.com"
+   }
+  ],
+  "2027-01-05": [
+   {
+    "c": "international",
+    "t": "Ukraine : troisième trêve annoncée à partir du 6 janvier",
+    "q": "6 au 8 janvier",
+    "x": "Moscou a annoncé une pause des combats pour le Noël orthodoxe, après celles de Noël et du Nouvel An. Son respect reste à vérifier.",
+    "l": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+    "s": "aljazeera.com"
+   },
+   {
+    "c": "candidat",
+    "t": "Nathalie Arthaud (Lutte ouvrière) en Guadeloupe",
+    "q": "Pointe-à-Pitre, salle Rémy Nainsouta : conférence de presse à 10 h 30, réunion publique à 18 h 30",
+    "x": "Rendez-vous annoncé par Lutte ouvrière dans le cadre d’une tournée en Guadeloupe et en Martinique.",
+    "l": "https://www.lutte-ouvriere.org/portail/agenda/nathalie-arthaud-guadeloupe-210156.html",
+    "s": "lutte-ouvriere.org",
+    "v": "Pointe-à-Pitre",
+    "ll": [
+     16.241,
+     -61.533
+    ]
    }
   ]
  }
