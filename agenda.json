@@ -1,25 +1,15 @@
 {
- "maj": "2026-12-25T07:30+01:00",
+ "maj": "2026-12-26T07:40+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-25": [
-   {
-    "c": "international",
-    "t": "Ukraine : trêve de Noël prévue jusqu’au 26",
-    "q": "24 au 26 décembre",
-    "x": "La pause des combats confirmée par Kiev et Moscou doit se poursuivre ce jour-là. Son respect reste à vérifier.",
-    "l": "https://www.thejournal.ie/ceasefire-russia-ukraine-christmas-period-7258768-Dec2026/",
-    "s": "thejournal.ie"
-   }
-  ],
   "2026-12-26": [
    {
     "c": "international",
-    "t": "Serbie : présidentielle anticipée demain",
-    "q": "Vote le 27 décembre",
-    "x": "Les Serbes élisent leur président dimanche. L’ancien parti au pouvoir ne présente pas de candidat.",
-    "l": "https://balkaninsight.com/2026/12/04/serbias-former-ruling-party-to-boycott-presidential-election/bi/",
-    "s": "balkaninsight.com"
+    "t": "Serbie : silence électoral avant la présidentielle",
+    "q": "Vote le 27 décembre, de 7 h à 20 h",
+    "x": "La campagne est close. Trois candidats sont en lice : Radomir Saicic, Ivica Dacic et Bogoljub Karic. Le parti SNS appelle à ne pas voter.",
+    "l": "https://n1info.rs/english/news/campaign-silence-begins-at-midnight-ahead-of-serbias-presidential-election/",
+    "s": "n1info.rs"
    }
   ],
   "2026-12-27": [
@@ -133,6 +123,16 @@
      16.241,
      -61.533
     ]
+   }
+  ],
+  "2027-01-06": [
+   {
+    "c": "international",
+    "t": "Ukraine : troisième trêve annoncée pour le Noël orthodoxe",
+    "q": "6 au 8 janvier",
+    "x": "Moscou a annoncé une pause des combats, après celles de Noël et du Nouvel An. Son respect reste à vérifier.",
+    "l": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+    "s": "aljazeera.com"
    }
   ]
  }
