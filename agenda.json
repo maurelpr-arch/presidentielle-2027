@@ -1,17 +1,7 @@
 {
- "maj": "2026-12-26T07:40+01:00",
+ "maj": "2026-12-27T07:30+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-26": [
-   {
-    "c": "international",
-    "t": "Serbie : silence électoral avant la présidentielle",
-    "q": "Vote le 27 décembre, de 7 h à 20 h",
-    "x": "La campagne est close. Trois candidats sont en lice : Radomir Saicic, Ivica Dacic et Bogoljub Karic. Le parti SNS appelle à ne pas voter.",
-    "l": "https://n1info.rs/english/news/campaign-silence-begins-at-midnight-ahead-of-serbias-presidential-election/",
-    "s": "n1info.rs"
-   }
-  ],
   "2026-12-27": [
    {
     "c": "international",
@@ -30,6 +20,19 @@
     "x": "Le Conseil de sécurité l’a recommandée le 21 décembre, faute d’accord sur un successeur à Antonio Guterres. Sa nomination relève de l’Assemblée générale.",
     "l": "https://aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
     "s": "aljazeera.com"
+   },
+   {
+    "c": "candidat",
+    "t": "Nouvelle Énergie (David Lisnard) : réunion publique à Metz",
+    "q": "Hôtel Mercure Metz Centre, 18 h 30",
+    "x": "Les Jeunes Énergies de la Moselle invitent à échanger sur l’actualité politique et le projet de David Lisnard pour la jeunesse et pour la France.",
+    "l": "https://www.unenouvelleenergie.fr/agenda/",
+    "s": "unenouvelleenergie.fr",
+    "v": "Metz",
+    "ll": [
+     49.1193,
+     6.1757
+    ]
    }
   ],
   "2026-12-29": [
@@ -133,6 +136,78 @@
     "x": "Moscou a annoncé une pause des combats, après celles de Noël et du Nouvel An. Son respect reste à vérifier.",
     "l": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
     "s": "aljazeera.com"
+   },
+   {
+    "c": "candidat",
+    "t": "Nouvelle Énergie (David Lisnard) : « Tour de la Gagne » dans le Var",
+    "q": "Complexe Saint-Exupéry, Draguignan, 18 h 30",
+    "x": "Rendez-vous annoncé par Nouvelle Énergie, le mouvement de David Lisnard.",
+    "l": "https://www.unenouvelleenergie.fr/agenda/",
+    "s": "unenouvelleenergie.fr",
+    "v": "Draguignan",
+    "ll": [
+     43.5366,
+     6.4646
+    ]
+   }
+  ],
+  "2027-01-07": [
+   {
+    "c": "candidat",
+    "t": "Nouvelle Énergie (David Lisnard) : afterwork de rentrée à Versailles",
+    "q": "7 Lieux, 3 avenue de Paris, 19 h, places limitées",
+    "x": "Rencontre de rentrée annoncée par la fédération des Yvelines de Nouvelle Énergie.",
+    "l": "https://www.unenouvelleenergie.fr/agenda/",
+    "s": "unenouvelleenergie.fr",
+    "v": "Versailles",
+    "ll": [
+     48.8014,
+     2.1301
+    ]
+   },
+   {
+    "c": "international",
+    "t": "Ukraine : trêve du Noël orthodoxe en cours",
+    "q": "Du 6 au 8 janvier",
+    "x": "La pause des combats annoncée par Moscou, après celles de Noël et du Nouvel An, couvre le Noël orthodoxe. Son respect reste à vérifier.",
+    "l": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+    "s": "aljazeera.com"
+   }
+  ],
+  "2027-01-08": [
+   {
+    "c": "international",
+    "t": "Ukraine : dernier jour annoncé de la trêve du Noël orthodoxe",
+    "q": "Du 6 au 8 janvier",
+    "x": "La troisième pause des combats des fêtes doit s’achever ce jour. Les deux camps ont déjà échangé des accusations de violations lors des précédentes.",
+    "l": "https://aa.com.tr/en/world/russia-ukraine-christmas-ceasefire-expires/4171438",
+    "s": "aa.com.tr"
+   },
+   {
+    "c": "candidat",
+    "t": "Jean-Luc Mélenchon (LFI) : réunion publique à Chennevières-sur-Marne",
+    "q": "Salle des fêtes de l’église Jean 23, 19 h 30, avec Mathilde Panot, Louis Boyard et Adel Amara",
+    "x": "Réunion publique de la campagne présidentielle annoncée sur le site du candidat.",
+    "l": "https://melenchon2027.fr/",
+    "s": "melenchon2027.fr",
+    "v": "Chennevières-sur-Marne",
+    "ll": [
+     48.7983,
+     2.5339
+    ]
+   },
+   {
+    "c": "candidat",
+    "t": "Jean-Luc Mélenchon (LFI) : réunion publique sur les éco-régions à Metz",
+    "q": "FJT Rozier de Pilâtre, 19 h 30, avec Claire Lejeune",
+    "x": "Réunion publique de la campagne présidentielle consacrée à la planification écologique, annoncée sur le site du candidat.",
+    "l": "https://melenchon2027.fr/",
+    "s": "melenchon2027.fr",
+    "v": "Metz",
+    "ll": [
+     49.1193,
+     6.1757
+    ]
    }
   ]
  }
