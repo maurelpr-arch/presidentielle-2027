@@ -1,24 +1,14 @@
 {
- "maj": "2026-12-27T07:30+01:00",
+ "maj": "2026-12-28T07:30+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-27": [
-   {
-    "c": "international",
-    "t": "Serbie : élection présidentielle anticipée",
-    "q": "Vote le 27 décembre",
-    "x": "Les Serbes élisent leur président. Le parti SNS ne présente pas de candidat et appelle à ne pas voter.",
-    "l": "https://www.bluewin.ch/en/news/vucic-calls-for-a-boycott-of-the-presidential-election-li.3697779",
-    "s": "bluewin.ch"
-   }
-  ],
   "2026-12-28": [
    {
     "c": "international",
-    "t": "ONU : Catherine Pollard recommandée pour l’intérim",
-    "q": "Intérim du 1er janvier au 28 février",
-    "x": "Le Conseil de sécurité l’a recommandée le 21 décembre, faute d’accord sur un successeur à Antonio Guterres. Sa nomination relève de l’Assemblée générale.",
-    "l": "https://aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+    "t": "Serbie : Radomir Saicic revendique la victoire à la présidentielle",
+    "q": "Scrutin du 27 décembre, résultats officiels attendus",
+    "x": "Le candidat de la Liste des étudiants se déclare vainqueur ; l’observatoire CRTA le projette à plus de 83 % des voix. La commission électorale n’a pas encore annoncé les résultats définitifs.",
+    "l": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
     "s": "aljazeera.com"
    },
    {
@@ -208,6 +198,39 @@
      49.1193,
      6.1757
     ]
+   }
+  ],
+  "2027-01-09": [
+   {
+    "c": "international",
+    "t": "Ukraine : fin des trêves des fêtes, négociations en cours",
+    "q": "Après la trêve du 6 au 8 janvier",
+    "x": "Les deux pauses prévues sous médiation américaine s’achèvent. Les discussions sur un plan de paix se poursuivent.",
+    "l": "https://www.lalibre.be/dernieres-depeches/2026/12/25/dernieres-heures-de-treve-pour-noel-entre-la-russie-et-lukraine-RS7KXQARGJCODPGQCOMMHYJJPY/",
+    "s": "lalibre.be"
+   },
+   {
+    "c": "candidat",
+    "t": "Jean-Luc Mélenchon (LFI) : meeting près de Montpellier",
+    "q": "Sud de France Arena, Pérols",
+    "x": "Premier meeting dans l’Hexagone depuis son déplacement aux Antilles, avec une « surprise culturelle » annoncée.",
+    "l": "https://www.parlons-politique.fr/elections/a-montpellier-melenchon-mise-sur-la-culture-pour-elargir-son-electorat-avant-la-presidentielle-de-2027_33265/",
+    "s": "parlons-politique.fr",
+    "v": "Pérols",
+    "ll": [
+     43.5636,
+     3.9505
+    ]
+   }
+  ],
+  "2027-01-10": [
+   {
+    "c": "international",
+    "t": "ONU : intérim de Catherine Pollard en cours",
+    "q": "Intérim jusqu’au 28 février",
+    "x": "Faute d’accord sur un successeur à Antonio Guterres, Catherine Pollard dirige l’organisation par intérim, sous réserve de l’Assemblée générale.",
+    "l": "https://aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+    "s": "aljazeera.com"
    }
   ]
  }
