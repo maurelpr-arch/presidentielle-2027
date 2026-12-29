@@ -1,30 +1,7 @@
 {
- "maj": "2026-12-28T07:30+01:00",
+ "maj": "2026-12-29T07:14+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-28": [
-   {
-    "c": "international",
-    "t": "Serbie : Radomir Saicic revendique la victoire à la présidentielle",
-    "q": "Scrutin du 27 décembre, résultats officiels attendus",
-    "x": "Le candidat de la Liste des étudiants se déclare vainqueur ; l’observatoire CRTA le projette à plus de 83 % des voix. La commission électorale n’a pas encore annoncé les résultats définitifs.",
-    "l": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
-    "s": "aljazeera.com"
-   },
-   {
-    "c": "candidat",
-    "t": "Nouvelle Énergie (David Lisnard) : réunion publique à Metz",
-    "q": "Hôtel Mercure Metz Centre, 18 h 30",
-    "x": "Les Jeunes Énergies de la Moselle invitent à échanger sur l’actualité politique et le projet de David Lisnard pour la jeunesse et pour la France.",
-    "l": "https://www.unenouvelleenergie.fr/agenda/",
-    "s": "unenouvelleenergie.fr",
-    "v": "Metz",
-    "ll": [
-     49.1193,
-     6.1757
-    ]
-   }
-  ],
   "2026-12-29": [
    {
     "c": "international",
@@ -33,6 +10,19 @@
     "x": "Kiev et Moscou ont confirmé une deuxième pause des combats, suivie d’une troisième du 6 au 8 janvier.",
     "l": "https://www.arabnews.pk/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3009996",
     "s": "arabnews.pk"
+   },
+   {
+    "c": "candidat",
+    "t": "Teddy Riner (sans étiquette) : étape en Guyane",
+    "q": "Déplacement annoncé mardi, programme détaillé non précisé",
+    "x": "Après la Guadeloupe puis la Martinique, le candidat poursuit sa tournée des outre-mer. Son équipe n’a pas détaillé le lieu ni l’heure des rendez-vous.",
+    "l": "https://www.sudradio.fr/politique/presidentielle-2027-teddy-riner-tente-de-relancer-sa-campagne-en-guadeloupe",
+    "s": "sudradio.fr",
+    "v": "Cayenne",
+    "ll": [
+     4.9372,
+     -52.326
+    ]
    }
   ],
   "2026-12-30": [
@@ -212,7 +202,7 @@
    {
     "c": "candidat",
     "t": "Jean-Luc Mélenchon (LFI) : meeting près de Montpellier",
-    "q": "Sud de France Arena, Pérols",
+    "q": "Sud de France Arena, Pérols, 15 h",
     "x": "Premier meeting dans l’Hexagone depuis son déplacement aux Antilles, avec une « surprise culturelle » annoncée.",
     "l": "https://www.parlons-politique.fr/elections/a-montpellier-melenchon-mise-sur-la-culture-pour-elargir-son-electorat-avant-la-presidentielle-de-2027_33265/",
     "s": "parlons-politique.fr",
@@ -231,6 +221,16 @@
     "x": "Faute d’accord sur un successeur à Antonio Guterres, Catherine Pollard dirige l’organisation par intérim, sous réserve de l’Assemblée générale.",
     "l": "https://aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
     "s": "aljazeera.com"
+   }
+  ],
+  "2027-01-11": [
+   {
+    "c": "international",
+    "t": "Ukraine : reprise espérée des négociations à trois après les trêves",
+    "q": "Après la trêve du 6 au 8 janvier ; date non fixée",
+    "x": "Le Kremlin dit espérer la reprise des pourparlers avec l’Ukraine et les États-Unis après les fêtes. Il écarte une prolongation des trêves.",
+    "l": "https://english.nv.ua/nation/ceasefire-and-talks-peskov-issues-new-statement-on-trilateral-format-50669935.html",
+    "s": "english.nv.ua"
    }
   ]
  }
