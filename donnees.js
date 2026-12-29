@@ -63,6 +63,7 @@ E("21 déc.","cand","Édouard Philippe : réunion publique à Colmar","Rendez-vo
 E("22 déc.","cand","Bruno Retailleau : « À vous la parole » à Belfort et Reichstett","Deux rendez-vous publics du candidat Les Républicains, à midi dans le Territoire de Belfort et à 18 h 30 dans le Bas-Rhin.",{re:1}),
 E("22 déc.","cand","Raphaël Glucksmann à Marseille","Visite de la cité de La Paternelle avec Amine Kessaci, qui soutient sa candidature.",{re:1}),
 E("23 déc.","inst","Dates de la présidentielle : le scrutin avancé aux 11 et 25 avril","L’Élysée annonce un premier tour le dimanche 11 avril et un second tour le 25 avril, au lieu des 18 avril et 2 mai. Le décret de convocation doit paraître au plus tard le 31 janvier.",{major:1,re:1}),
+E("26 déc.","cand","Teddy Riner : premier meeting de campagne en Guadeloupe","Le candidat sans étiquette s’adresse à environ 400 personnes au Gosier. Il doit poursuivre en Martinique puis en Guyane."),
 {t:"today"},
 E("Fin janvier","cand","Décision attendue de François Hollande","Le 16 décembre sur BFMTV, il a dit ne pas être candidat à ce jour et se prononcer fin janvier.",{re:1}),
 M("Janvier 2027"),
