@@ -1,17 +1,7 @@
 {
- "maj": "2026-12-30T07:13+01:00",
+ "maj": "2026-12-31T07:30+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2026-12-30": [
-   {
-    "c": "international",
-    "t": "Iran : interdiction d’Ormuz aux navires touchant Israël dès le 1er janvier",
-    "q": "Entrée en vigueur annoncée le 1er janvier 2027",
-    "x": "Téhéran a annoncé que les navires faisant escale dans des ports israéliens seront exclus du détroit pendant 24 mois à partir du 1er janvier.",
-    "l": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/",
-    "s": "thedefensepost.com"
-   }
-  ],
   "2026-12-31": [
    {
     "c": "international",
@@ -83,6 +73,14 @@
      16.241,
      -61.533
     ]
+   },
+   {
+    "c": "parlement",
+    "t": "Sénat : questions au Gouvernement et projet de loi sur la Polynésie française",
+    "q": "Séance publique, 15 h puis 16 h 30 ; calendrier indicatif",
+    "x": "Reprise des séances après la suspension des fêtes : questions d’actualité, puis examen du projet de loi sur l’adaptation du code général des collectivités territoriales en Polynésie française.",
+    "l": "https://www.senat.fr/fileadmin/cru-1797329324/Commissions/Lois/Programme_previsionnel.pdf",
+    "s": "senat.fr"
    }
   ],
   "2027-01-06": [
@@ -218,6 +216,32 @@
     "x": "Catherine Pollard assure l’intérim à la tête de l’ONU après le départ d’Antonio Guterres. Le choix d’un secrétaire général permanent reste ouvert.",
     "l": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
     "s": "aljazeera.com"
+   },
+   {
+    "c": "parlement",
+    "t": "Sénat : projet de loi sur l’intégrité publique",
+    "q": "Semaine du Gouvernement, séance à partir de 14 h ; calendrier indicatif",
+    "x": "Examen prévu du projet de loi et du projet de loi organique portant diverses dispositions relatives à l’intégrité publique.",
+    "l": "https://www.senat.fr/fileadmin/cru-1797329324/Commissions/Lois/Programme_previsionnel.pdf",
+    "s": "senat.fr"
+   }
+  ],
+  "2027-01-13": [
+   {
+    "c": "international",
+    "t": "Royaume-Uni : visite annoncée du Premier ministre chinois Li Qiang",
+    "q": "13 au 15 janvier ; programme à confirmer",
+    "x": "Le chef du gouvernement chinois est attendu à Londres pour une visite de trois jours, selon l’agenda des événements publié par Reuters.",
+    "l": "https://www.devdiscourse.com/article/international/4025138-political-and-general-news-events-from-december-23",
+    "s": "devdiscourse.com"
+   },
+   {
+    "c": "parlement",
+    "t": "Sénat : questions au Gouvernement et règlement du Sénat",
+    "q": "Séance publique, 15 h puis 16 h 30 ; calendrier indicatif",
+    "x": "Questions d’actualité au Gouvernement, puis examen d’une proposition de résolution modifiant le règlement du Sénat.",
+    "l": "https://www.senat.fr/fileadmin/cru-1797329324/Commissions/Lois/Programme_previsionnel.pdf",
+    "s": "senat.fr"
    }
   ]
  }
