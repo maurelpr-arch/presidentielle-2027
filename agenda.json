@@ -1,17 +1,7 @@
 {
- "maj": "2027-01-01T07:30+01:00",
+ "maj": "2027-01-02T07:30+01:00",
  "note": "Rendez-vous annoncés par les candidats et leurs partis, ordres du jour de l’Assemblée nationale et du Sénat, et une information internationale majeure quand il y en a une. À vérifier auprès des sources avant de vous déplacer.",
  "jours": {
-  "2027-01-01": [
-   {
-    "c": "international",
-    "t": "Iran : interdiction d’Ormuz aux navires touchant Israël en vigueur",
-    "q": "Entrée en vigueur annoncée le 1er janvier 2027",
-    "x": "L’Iran a annoncé que les navires faisant escale dans un port israélien seront interdits dans le détroit d’Ormuz pendant 24 mois à compter de cette date.",
-    "l": "https://thedefensepost.com/2026/12/11/iran-isreali-port-hormuz-ban/",
-    "s": "thedefensepost.com"
-   }
-  ],
   "2027-01-02": [
    {
     "c": "international",
